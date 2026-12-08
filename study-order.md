@@ -12,6 +12,145 @@ Every session uses these set numbers. Sets 1 to 31 are HSK 1. Sets 32 to 52 are 
 
 Sources: hsklord.com lists for new HSK 1 and HSK 2 (CLEC syllabus, 15 November 2025). Meanings here are the real everyday meanings, not the site's auto-generated ones.
 
+## The exam (official CTI sample paper)
+
+Source: CTI, "新版HSK（1-6级）考试结构与样题示例" (published December 2025, in use from July 2026). 60 questions, about 60 minutes. No speaking test at HSK 2.
+
+| Section | Part | Questions | What you do |
+|---|---|---|---|
+| Listening (about 17 min) | 1 | 5 | Hear a sentence. Pick the matching picture from 3. |
+| | 2 | 10 | Hear a short dialogue. Pick the matching picture from 6. |
+| | 3 | 10 | Hear a dialogue and a question. Pick the answer from 3 (words, with pinyin). |
+| Reading (25 min) | 1 | 5 | Read a sentence. Pick the matching picture from 6. |
+| | 2 | 5 | Fill the gap in a sentence. Pick the word from a bank of 6. |
+| | 3 | 10 | Match each question to its answer, from 6. |
+| | 4 | 5 | Read a short text, then pick 1 of 3 to complete a ★ statement about it. |
+| Writing (10 min) | 1 | 5 | A character has a part missing. Pick the missing part from 6 (example: 亻 + ? = 什, answer 十). |
+| | 2 | 5 | A sentence has a gap with the pinyin above it. Write the character (example: 你想喝（chá）还是喝咖啡？ answer 茶). |
+
+In the sample paper, all reading and writing sentences have pinyin printed above the characters.
+
+Writing on the computer test: you don't handwrite. For part 2 you type the pinyin and pick the character from the input list. That list shows characters with the same sound (chá: 茶, 查, 差...), so you must know the exact pinyin and recognise the right character. Source for this is Wikipedia, not an official CTI document, so check it in the official mock test on chinesetest.cn.
+
+## Writing list: the official 100 characters
+
+Source: CLEC syllabus (November 2025), "HSK（一级）~（二级）书写字". These are the only characters the writing section uses. Learn their parts and exact shape. The set column says where you first meet each one.
+
+| Character | Parts | First in set |
+|---|---|---|
+| 不 | one piece | 1 |
+| 好 | 女 woman + 子 child | 1 |
+| 你 | 亻 person + 尔 | 1 |
+| 他 | 亻 person + 也 | 1 |
+| 她 | 女 woman + 也 | 1 |
+| 我 | one piece (戈 spear on the right) | 1 |
+| 八 | one piece | 2 |
+| 二 | one piece | 2 |
+| 九 | one piece | 2 |
+| 六 | one piece | 2 |
+| 七 | one piece | 2 |
+| 三 | one piece | 2 |
+| 十 | one piece | 2 |
+| 四 | one piece | 2 |
+| 五 | one piece | 2 |
+| 一 | one piece | 2 |
+| 大 | 一 + 人 (a person with arms out) | 3 |
+| 家 | 宀 roof + 豕 pig | 3 |
+| 们 | 亻 person + 门 door (sound men) | 3 |
+| 人 | one piece | 3 |
+| 对 | 又 hand + 寸 inch | 4 |
+| 很 | 彳 step + 艮 | 4 |
+| 吗 | 口 mouth + 马 horse (sound ma) | 4 |
+| 么 | 丿 + 厶 | 4 |
+| 什 | 亻 person + 十 ten | 4 |
+| 是 | 日 sun on top + 疋 | 4 |
+| 也 | one piece | 4 |
+| 叫 | 口 mouth + 丩 | 5 |
+| 没 | 氵 water + 殳 (几 + 又) | 5 |
+| 名 | 夕 evening + 口 mouth | 5 |
+| 字 | 宀 roof + 子 child | 5 |
+| 百 | 一 one + 白 white | 6 |
+| 多 | two 夕 (evening) stacked | 6 |
+| 个 | 人 roof + 丨 | 6 |
+| 几 | one piece | 6 |
+| 两 | one piece | 6 |
+| 少 | 小 small + 丿 | 6 |
+| 岁 | 山 mountain + 夕 evening | 6 |
+| 爸 | 父 father + 巴 (sound ba) | 7 |
+| 的 | 白 white + 勺 spoon | 7 |
+| 儿 | one piece (2 strokes) | 7 |
+| 哥 | two 可 stacked | 7 |
+| 姐 | 女 woman + 且 | 7 |
+| 妈 | 女 woman + 马 horse (sound ma) | 7 |
+| 子 | one piece (child) | 7 |
+| 女 | one piece (woman) | 7 |
+| 口 | one piece (mouth) | 8 |
+| 男 | 田 field + 力 strength | 8 |
+| 生 | one piece | 8 |
+| 小 | one piece | 8 |
+| 今 | 人 roof + 一 + ㇇ | 9 |
+| 年 | one piece | 9 |
+| 去 | 土 + 厶 | 9 |
+| 日 | one piece (sun) | 9 |
+| 天 | 一 + 大 big | 9 |
+| 月 | one piece (moon) | 9 |
+| 半 | 丷 + 二 + 丨 (one piece) | 10 |
+| 点 | 占 + 灬 fire dots | 10 |
+| 分 | 八 + 刀 knife | 10 |
+| 时 | 日 sun + 寸 inch | 10 |
+| 现 | 王 king (jade) + 见 see | 10 |
+| 在 | one piece (土 earth inside) | 10 |
+| 间 | 门 door + 日 sun | 11 |
+| 上 | one piece | 11 |
+| 午 | one piece | 11 |
+| 下 | one piece | 11 |
+| 中 | 口 + 丨 line through | 11 |
+| 茶 | 艹 grass + 人 person + 木 tree | 13 |
+| 爱 | 爫 claw + 冖 cover + 友 friend | 15 |
+| 和 | 禾 grain + 口 mouth | 15 |
+| 了 | one piece | 15 |
+| 要 | 覀 + 女 woman | 15 |
+| 有 | 𠂇 hand + 月 moon | 15 |
+| 那 | left part + 阝 ear on the right | 17 |
+| 这 | 文 + 辶 walking | 17 |
+| 边 | 力 power + 辶 walking | 18 |
+| 国 | 囗 enclosure + 玉 jade | 19 |
+| 后 | one piece | 19 |
+| 来 | one piece | 20 |
+| 书 | one piece | 21 |
+| 同 | 冂 frame + 一 + 口 | 22 |
+| 学 | ⺍ + 冖 cover + 子 child | 22 |
+| 习 | one piece | 23 |
+| 写 | 冖 cover + 与 | 23 |
+| 汉 | 氵 water + 又 | 24 |
+| 说 | 讠 speech + 兑 | 24 |
+| 文 | one piece | 24 |
+| 语 | 讠 speech + 吾 (五 + 口) | 24 |
+| 工 | one piece | 25 |
+| 作 | 亻 person + 乍 | 25 |
+| 打 | 扌 hand + 丁 | 28 |
+| 会 | 人 roof + 云 | 30 |
+| 可 | 丁 + 口 mouth | 30 |
+| 以 | one piece | 30 |
+| 还 | 不 + 辶 walking | 31 |
+| 长 | one piece | 34 |
+| 地 | 土 earth + 也 | 39 |
+| 过 | 寸 + 辶 walking | 46 |
+| 比 | two 匕 side by side | 51 |
+| 为 | one piece | 51 |
+
+Parts that repeat most in the 100: 亻 person (你 他 们 什 作), 女 woman (女 好 她 妈 姐 要), 辶 walking (这 过 还 边), 口 mouth (口 叫 吗 和 名 可 哥 中), 氵 water (汉 没), 讠 speech (说 语), 宀 roof (家 字), 子 child (子 好 字 学).
+
+## Session rules
+
+Every session: ask which sets are done, then use the mode asked for. Plain English, short sentences, blunt corrections. Never use a word from a set not done yet unless it is marked as new. Priority until March: listening and reading, then writing. Speaking later.
+
+- **Learn** ("learn set 5"): interactive page. Each word: character, pinyin, real meaning, audio in a zh-CN voice (slow, then normal). One example sentence with audio, using known words only. Radicals and parts for every character, and a mark on characters from the writing list.
+- **Quiz** ("quiz me"): follows the official paper above, all 9 question types, words from done sets only. Listening audio plays twice. Pictures are icons. Pinyin above reading text, like the real paper. Score at the end, plus the list of wrong words.
+- **Writing** (part of every quiz, or "writing" on its own): part 1, pick the missing part of a character (亻, 女, 辶, 氵...). Part 2, sentence with a gap and pinyin, pick the right character from same-sound and lookalike options. Only characters from the writing list in done sets.
+- **Tones** ("tones"): play one of two similar words (买 mǎi, 卖 mài) and pick which one was heard.
+- **Grammar**: teach and quiz each pattern from the grammar map once its set is done.
+
 ## Pace and the 17 January checkpoint
 
 One set a day (8 to 10 words) finishes all 52 sets in about 7.5 weeks. Starting set 1 by 7 December, you finish around 27 January. That leaves about 6 weeks for review and practice tests.
@@ -125,6 +264,8 @@ Each grammar point gets taught and quizzed once its set is done.
 
 ### Set 1: Hello and you/me
 
+Writing list characters new in this set: 你 我 他 她 好 不
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 你 | nǐ | you |
@@ -139,6 +280,8 @@ Each grammar point gets taught and quizzed once its set is done.
 | 10 | 再见 | zàijiàn | goodbye |
 
 ### Set 2: Numbers 1 to 10
+
+Writing list characters new in this set: 一 二 三 四 五 六 七 八 九 十
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -157,6 +300,8 @@ Each grammar point gets taught and quizzed once its set is done.
 
 Grammar: 们 for plural people
 
+Writing list characters new in this set: 们 大 家 人
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 们 | men | plural ending for people |
@@ -173,6 +318,8 @@ Grammar: 们 for plural people
 ### Set 4: Yes, no, questions
 
 Grammar: 吗 questions; 呢 'what about...?'; 不 for 'not'; 也 and 都 placement
+
+Writing list characters new in this set: 是 吗 什 么 很 也 对
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -191,6 +338,8 @@ Grammar: 吗 questions; 呢 'what about...?'; 不 for 'not'; 也 and 都 placeme
 
 Grammar: Name questions: 你叫什么名字？
 
+Writing list characters new in this set: 没 叫 名 字
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 对不起 | duìbuqǐ | sorry |
@@ -207,6 +356,8 @@ Grammar: Name questions: 你叫什么名字？
 ### Set 6: Counting and age
 
 Grammar: Number + measure word + noun (两个人); 几 vs 多少
+
+Writing list characters new in this set: 两 百 几 多 少 个 岁
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -225,6 +376,8 @@ Grammar: Number + measure word + noun (两个人); 几 vs 多少
 
 Grammar: 的 for possession (我的书); close family can drop it (我妈妈)
 
+Writing list characters new in this set: 爸 妈 哥 姐 儿 子 女 的
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 爸爸 | bàba | dad |
@@ -239,6 +392,8 @@ Grammar: 的 for possession (我的书); close family can drop it (我妈妈)
 | 10 | 的 | de | possessive particle ('s): 我的 = my |
 
 ### Set 8: More people
+
+Writing list characters new in this set: 口 男 生 小
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -257,6 +412,8 @@ Grammar: 的 for possession (我的书); close family can drop it (我妈妈)
 
 Grammar: Date order: year, month, day (2027年3月14日)
 
+Writing list characters new in this set: 天 今 年 去 月 日
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 天 | tiān | day; sky |
@@ -274,6 +431,8 @@ Grammar: Date order: year, month, day (2027年3月14日)
 
 Grammar: Time words go before the verb (我明天去)
 
+Writing list characters new in this set: 点 分 时 半 现 在
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 星期 | xīngqī | week |
@@ -288,6 +447,8 @@ Grammar: Time words go before the verb (我明天去)
 | 10 | 现在 | xiànzài | now |
 
 ### Set 11: Parts of the day
+
+Writing list characters new in this set: 上 午 中 下 间
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -317,6 +478,8 @@ Grammar: Time words go before the verb (我明天去)
 | 10 | 好吃 | hǎochī | tasty |
 
 ### Set 13: Drinks, fruit, meals
+
+Writing list characters new in this set: 茶
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -352,6 +515,8 @@ Grammar: Prices: 多少钱？ 十块钱
 
 Grammar: 有 / 没有 (never 不有); 不 vs 没 (don't vs didn't); 太…了; 了 for things that happened
 
+Writing list characters new in this set: 要 爱 有 和 了
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 要 | yào | to want; to need; will |
@@ -385,6 +550,8 @@ Grammar: Adjective after 很 (她很漂亮), no 是
 
 Grammar: 这/那/哪 + measure word + noun (这个人)
 
+Writing list characters new in this set: 这 那
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 这 | zhè | this |
@@ -401,6 +568,8 @@ Grammar: 这/那/哪 + measure word + noun (这个人)
 ### Set 18: Here, there, where
 
 Grammar: 在 + place (我在家); 住在
+
+Writing list characters new in this set: 边
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -419,6 +588,8 @@ Grammar: 在 + place (我在家); 住在
 
 Grammar: Place + 上/里/外 (桌子上)
 
+Writing list characters new in this set: 后 国
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 上 | shàng | on, above, up; last (上个月) |
@@ -436,6 +607,8 @@ Grammar: Place + 上/里/外 (桌子上)
 
 Grammar: 坐 + vehicle; 去 + place
 
+Writing list characters new in this set: 来
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 去 | qù | to go |
@@ -451,6 +624,8 @@ Grammar: 坐 + vehicle; 去 + place
 
 ### Set 21: Places in town
 
+Writing list characters new in this set: 书
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 医院 | yīyuàn | hospital |
@@ -464,6 +639,8 @@ Grammar: 坐 + vehicle; 去 + place
 | 9 | 家 | jiā | home; family |
 
 ### Set 22: School and students
+
+Writing list characters new in this set: 学 同
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -480,6 +657,8 @@ Grammar: 坐 + vehicle; 去 + place
 
 ### Set 23: Studying
 
+Writing list characters new in this set: 习 写
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 学 | xué | to learn |
@@ -495,6 +674,8 @@ Grammar: 坐 + vehicle; 去 + place
 
 ### Set 24: Language and talking
 
+Writing list characters new in this set: 汉 语 文 说
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 汉语 | Hànyǔ | Chinese (language) |
@@ -508,6 +689,8 @@ Grammar: 坐 + vehicle; 去 + place
 | 9 | 问题 | wèntí | question; problem |
 
 ### Set 25: Daily routine and work
+
+Writing list characters new in this set: 工 作
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -558,6 +741,8 @@ Grammar: 有点儿 + adjective for a bit too much (有点儿冷)
 
 Grammar: 给 + person (给妈妈打电话)
 
+Writing list characters new in this set: 打
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 电话 | diànhuà | phone (call) |
@@ -590,6 +775,8 @@ Grammar: Result verbs: 看 vs 看见, 听 vs 听见
 
 Grammar: 能 vs 会 vs 可以; 不要 for 'don't'
 
+Writing list characters new in this set: 会 可 以
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 能 | néng | can, be able to |
@@ -604,6 +791,8 @@ Grammar: 能 vs 会 vs 可以; 不要 for 'don't'
 ### Set 31: Small useful words
 
 Grammar: 正在 + verb for -ing; 还 (still) vs 再 (again)
+
+Writing list characters new in this set: 还
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -649,6 +838,8 @@ Grammar: 正在 + verb for -ing; 还 (still) vs 再 (again)
 | 10 | 介绍 | jièshào | to introduce |
 
 ### Set 34: The body
+
+Writing list characters new in this set: 长
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -730,6 +921,8 @@ Grammar: A 离 B 很远/很近; 往 + direction
 | 10 | 走路 | zǒulù | to walk (on foot) |
 
 ### Set 39: Bus, metro, taxi
+
+Writing list characters new in this set: 地
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
@@ -834,6 +1027,8 @@ Grammar: A 离 B 很远/很近; 往 + direction
 
 Grammar: 次 for 'times' (去过两次); 快要…了
 
+Writing list characters new in this set: 过
+
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
 | 1 | 周 | zhōu | week |
@@ -914,6 +1109,8 @@ Grammar: Verb + direction (拿出来, 走过去)
 ### Set 51: Because, but, so, than
 
 Grammar: 因为…所以…; 虽然…但是…; A 比 B + adjective; 还是 in questions
+
+Writing list characters new in this set: 为 比
 
 | # | Word | Pinyin | Meaning |
 |---|---|---|---|
