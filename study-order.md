@@ -148,8 +148,17 @@ Every session: ask which sets are done, then use the mode asked for. Plain Engli
 - **Learn** ("learn set 5"): interactive page. Each word: character, pinyin, real meaning, audio in a zh-CN voice (slow, then normal). One example sentence with audio, using known words only. Radicals and parts for every character, and a mark on characters from the writing list. Pinyin hidden by default (tap to peek, or a Show pinyin switch).
 - **Quiz** ("quiz me"): follows the official paper above, all 9 question types, words from done sets only. Listening audio plays twice. Pictures are icons. Pinyin hidden by default, with a Show pinyin switch (the real paper prints pinyin above reading text, so practise both ways). Score at the end, plus the list of wrong words.
 - **Writing** (part of every quiz, or "writing" on its own): part 1, pick the missing part of a character (亻, 女, 辶, 氵...). Part 2, sentence with a gap and pinyin, pick the right character from same-sound and lookalike options. Only characters from the writing list in done sets.
+- **Parts** ("parts 2"): interactive lesson on 10 character parts: story, position, example characters with audio, then two drills (spot the part, missing part in exam style). From then on, every learn page breaks each character into these parts.
 - **Tones** ("tones"): play one of two similar words (买 mǎi, 卖 mài) and pick which one was heard.
 - **Grammar**: teach and quiz each pattern from the grammar map once its set is done.
+
+## Character parts lessons (do these before set 2)
+
+Characters are built from parts. Learning the common parts first turns "pictures" into pieces you know. 10 parts per lesson. Pass both drills (8 out of 10) before moving on.
+
+- [ ] Parts 1: 亻 person, 女 woman, 子 child, 口 mouth, 讠 speech, 氵 water, 日 sun, 月 moon/body, 木 tree, 辶 walking
+- [ ] Parts 2: 宀 roof, 门 door, 心/忄 heart, 扌 hand, 艹 grass, 土 earth, 灬 fire, 饣 food, 纟 silk, 足 foot
+- [ ] Parts 3: 彳 step, 目 eye, 疒 illness, 钅 metal, 雨 rain, 米 rice, 力 strength, 田 field, plus sound families 马 (妈 吗) and 青 (请 晴)
 
 ## Pace and the 17 January checkpoint
 
