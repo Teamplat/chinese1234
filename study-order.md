@@ -145,8 +145,8 @@ Parts that repeat most in the 100: 亻 person (你 他 们 什 作), 女 woman (
 
 Every session: ask which sets are done, then use the mode asked for. Plain English, short sentences, blunt corrections. Never use a word from a set not done yet unless it is marked as new. Priority until March: listening and reading, then writing. Speaking later.
 
-- **Learn** ("learn set 5"): interactive page. Each word: character, pinyin, real meaning, audio in a zh-CN voice (slow, then normal). One example sentence with audio, using known words only. Radicals and parts for every character, and a mark on characters from the writing list.
-- **Quiz** ("quiz me"): follows the official paper above, all 9 question types, words from done sets only. Listening audio plays twice. Pictures are icons. Pinyin above reading text, like the real paper. Score at the end, plus the list of wrong words.
+- **Learn** ("learn set 5"): interactive page. Each word: character, pinyin, real meaning, audio in a zh-CN voice (slow, then normal). One example sentence with audio, using known words only. Radicals and parts for every character, and a mark on characters from the writing list. Pinyin hidden by default (tap to peek, or a Show pinyin switch).
+- **Quiz** ("quiz me"): follows the official paper above, all 9 question types, words from done sets only. Listening audio plays twice. Pictures are icons. Pinyin hidden by default, with a Show pinyin switch (the real paper prints pinyin above reading text, so practise both ways). Score at the end, plus the list of wrong words.
 - **Writing** (part of every quiz, or "writing" on its own): part 1, pick the missing part of a character (亻, 女, 辶, 氵...). Part 2, sentence with a gap and pinyin, pick the right character from same-sound and lookalike options. Only characters from the writing list in done sets.
 - **Tones** ("tones"): play one of two similar words (买 mǎi, 卖 mài) and pick which one was heard.
 - **Grammar**: teach and quiz each pattern from the grammar map once its set is done.
