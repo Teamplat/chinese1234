@@ -154,11 +154,13 @@ Every session: ask which sets are done, then use the mode asked for. Plain Engli
 
 ## Character parts lessons (do these before set 2)
 
-Characters are built from parts. Learning the common parts first turns "pictures" into pieces you know. 10 parts per lesson. Pass both drills (8 out of 10) before moving on.
+Characters are built from parts. Learning the common parts first turns "pictures" into pieces you know. 50 parts in 5 lessons of 10, all taken from the characters in the 52 sets. Practise them with the Character Parts Games page (5 games). Pass the missing-part game with 80% for a lesson before moving on.
 
-- [ ] Parts 1: 亻 person, 女 woman, 子 child, 口 mouth, 讠 speech, 氵 water, 日 sun, 月 moon/body, 木 tree, 辶 walking
-- [ ] Parts 2: 宀 roof, 门 door, 心/忄 heart, 扌 hand, 艹 grass, 土 earth, 灬 fire, 饣 food, 纟 silk, 足 foot
-- [ ] Parts 3: 彳 step, 目 eye, 疒 illness, 钅 metal, 雨 rain, 米 rice, 力 strength, 田 field, plus sound families 马 (妈 吗) and 青 (请 晴)
+- [ ] Parts 1 (People, mouth, water, sun): 亻 person, 女 woman, 子 child, 口 mouth, 讠 speech, 氵 water, 日 sun, day, 月 moon; body, 木 tree, wood, 辶 walking
+- [ ] Parts 2 (Home, heart, hands, food): 宀 roof, 门 door, 心/忄 heart, 扌/手 hand, 艹 grass, 土 earth, 灬 fire, 饣 food, 纟 silk, 足 foot
+- [ ] Parts 3 (Body, tools, fields): 彳 step, 目 eye, 疒 illness, 钅 metal, 雨 rain, 刂 knife, 力 strength, 田 field, 王 jade, 广 shelter
+- [ ] Parts 4 (Shapes and size): 人 person (roof), 大 big, 夕 evening, 囗 enclosure, ⺮ bamboo, 阝 town; hill, 冫 ice, 欠 open mouth, 见 see, 走 go, walk
+- [ ] Parts 5 (Sound parts): 马 sound ma, 也 sound ta / ye, 青 sound qing / jing, 巴 sound ba, 占 sound dian / zhan, 乍 sound zuo / zen, 方 sound fang / pang, 元 sound yuan / wan, 交 sound jiao / xiao, 包 sound bao / pao
 
 ## Pace and the 17 January checkpoint
 
