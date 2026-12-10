@@ -180,7 +180,7 @@ At the 17 January checkpoint, count your finished sets:
 
 Tick a set when you score 80% or more on it.
 
-- [ ] Set 1: Hello and you/me (10 words)
+- [x] Set 1: Hello and you/me (10 words)
 - [ ] Set 2: Numbers 1 to 10 (10 words)
 - [ ] Set 3: We, they, who (10 words)
 - [ ] Set 4: Yes, no, questions (10 words)
