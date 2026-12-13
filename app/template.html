@@ -327,6 +327,10 @@ const later=(ms,f)=>{const t=board._tok;setTimeout(()=>{if(board._tok===t)f()},m
 function finish(title,score,total,miss,again){board.innerHTML=`<div class="score">${score}/${total}</div><p style="font-size:18px;margin:8px 0 0">${title}</p>
  ${miss.length?`<p style="margin:14px 0 0"><b>To review:</b></p><ul class="miss">${miss.join("")}</ul>`:"<p>No mistakes.</p>"}<div class="row"><button class="main" id="again">Play again</button></div>`;
  board.querySelector("#again").onclick=again}
+const HOW=k=>store.get("hsk-app-n-"+k,10);
+function howRow(k,total,again){const cur=HOW(k);return `<div class="row" style="margin:0 0 10px" data-how="${k}"><span class="meta">How many:</span>${[10,20,"all"].map(z=>`<button class="sz" data-z="${z}" aria-pressed="${z===cur}">${z==="all"?`All ${total}`:z}</button>`).join("")}</div>`}
+function bindHow(k,again){board.querySelectorAll(`[data-how="${k}"] .sz`).forEach(b=>b.onclick=()=>{store.set("hsk-app-n-"+k,b.dataset.z==="all"?"all":+b.dataset.z);again()})}
+const howMany=(k,len)=>{const h=HOW(k);return h==="all"?len:Math.min(h,len)};
 const passMsg=(s,n)=>s>=Math.ceil(n*.8)?"Pass. 80% or more.":"Not yet. Aim for 80%. Look at the ones below, then play again.";
 const wline=w=>`<span class="zh">${esc(w.c)}</span> ${py(w.s)}, ${esc(w.m)} <span class="meta">(set ${w.set})</span>`;
 
@@ -340,7 +344,7 @@ function distractors(t,all){const tt=tl(t),tf=full(t);
  const rest=shuf(cand.filter(o=>!near.includes(o)));const out=[...near];
  for(const o of rest){if(out.length>=3)break;if(!out.some(x=>full(x)===full(o)))out.push(o)}return out}
 function listenGame(){const all=pool();if(all.length<4){board.innerHTML="<p>Tick sets with at least 4 words.</p>";return}
- const N=Math.min(10,all.length),qs=deck("ls"+sig(),all,N);let i=0,score=0;const miss=[];
+ const N=howMany("ls",all.length),qs=deck("ls"+sig(),all,N);let i=0,score=0;const miss=[];
  function ask(){const t=qs[i],opts=shuf([t,...distractors(t,all)]);let answered=false;board._tok={};
   board.innerHTML=`<div class="top"><b>Question ${i+1} of ${N}</b><span class="meta">Score: ${score}</span></div>
   <div class="row"><button class="main" id="rep"><span class="ic"></span>Play again (twice)</button></div>
@@ -353,8 +357,8 @@ function listenGame(){const all=pool();if(all.length<4){board.innerHTML="<p>Tick
    else{b.classList.add("wrong");miss.push(`<li>You heard ${wline(t)}. You picked <span class="zh">${esc(o.c)}</span> ${py(o.s)}.</li>`);fb.innerHTML=`<b class="no">Wrong.</b> You heard ${wline(t)}. You picked <span class="zh">${esc(o.c)}</span> ${py(o.s)}, ${esc(o.m)}.`}
    board.querySelector("#nx").innerHTML=`<button class="main" id="nb">${i<N-1?"Next question":"See my score"}</button>`;const nb=board.querySelector("#nb");nb.focus({preventScroll:true});
    nb.onclick=()=>{i++;i<N?ask():finish(passMsg(score,N),score,N,miss,listenGame)}}}
- board.innerHTML=`<p style="margin-top:0">Turn your sound on. Each word plays twice, like in the exam. Pick what you heard. The wrong options sound similar on purpose.</p><button class="main" id="go"><span class="ic"></span>Start listening check</button>`;
- board.querySelector("#go").onclick=ask}
+ board.innerHTML=`${howRow("ls",all.length)}<p style="margin-top:0">${N} questions from ${all.length} words. Turn your sound on. Each word plays twice, like in the exam. Pick what you heard. The wrong options sound similar on purpose.</p><button class="main" id="go"><span class="ic"></span>Start listening check</button>`;
+ bindHow("ls",listenGame);board.querySelector("#go").onclick=ask}
 
 /* grid: tap a word, type its meaning */
 function tapGrid(items,label,acc,show,sayIt,again,sizeKey){const N=items.length,found=new Set();let at=-1,over=false,wrong=0;board._tok={};
@@ -382,12 +386,13 @@ function piecesGame(){const ks=ppool();if(!ks.length){board.innerHTML="<p>No pie
  tapGrid(items,"Pieces grid",x=>accP(x.c),x=>PC[x.c].n,()=>{},piecesGame)}
 
 /* type the meaning: one at a time */
-function typeGame(go){const all=pool();const N=Math.min(15,all.length),qs=deck("ty"+sig(),all,N);let i=0,score=0;const miss=[];
+function typeGame(go){const all=pool();const N=howMany("ty",all.length),qs=deck("ty"+sig(),all,N);let i=0,score=0;const miss=[];
  function ask(){const w=qs[i];board._tok={};let doneQ=false;
-  board.innerHTML=`<div class="top"><b>Word ${i+1} of ${N}</b><span class="meta">Score: ${score}</span></div>
+  board.innerHTML=`${i===0?howRow("ty",all.length):""}<div class="top"><b>Word ${i+1} of ${N}</b><span class="meta">Score: ${score}</span></div>
   <div class="q"><div class="sq big ${wsz(w.c)}"><span class="zh">${esc(w.c)}</span></div><button id="hear"><span class="ic"></span>Hear it</button></div>
   <div class="one"><label for="one">What does it mean?</label><input id="one" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type the meaning, then press Enter">
   <div class="row"><button class="main" id="go">Check</button><button id="skip">I don't know</button></div><div class="fb" id="fb"></div></div>`;
+  if(i===0)bindHow("ty",()=>typeGame(true));
   const inp=board.querySelector("#one"),fb=board.querySelector("#fb"),hear=board.querySelector("#hear");hear.onclick=()=>play(w.c,hear,"slow");
   const next=()=>{i++;i<N?ask():finish(passMsg(score,N),score,N,miss,()=>typeGame(true))};
   const grade=skip=>{if(doneQ){next();return}const r=skip?{ok:false}:check(inp.value,accW(w));if(r.empty){inp.classList.add("shake");setTimeout(()=>inp.classList.remove("shake"),400);return}
@@ -403,14 +408,15 @@ function typeGame(go){const all=pool();const N=Math.min(15,all.length),qs=deck("
 /* sentence builder: put the words in order */
 const PUN=/^[，。！？、：；]$/;
 function buildGame(){const all=pool().filter(w=>w.toks.filter(t=>!PUN.test(t)).length>=3);if(!all.length){board.innerHTML="<p>These sets have no sentences of 3 words or more yet. Tick more sets.</p>";return}
- const N=Math.min(8,all.length),qs=deck("sb"+sig(),all,N);let i=0,score=0;const miss=[];
+ const N=howMany("sb",all.length),qs=deck("sb"+sig(),all,N);let i=0,score=0;const miss=[];
  function ask(){const w=qs[i];board._tok={};const ans=w.toks.filter(t=>!PUN.test(t));let order=shuf(ans.map((t,k)=>k));let tries=0;
   while(order.every((v,k)=>ans[v]===ans[k])&&tries++<20)order=shuf(order);
   let picked=[],doneQ=false;
-  board.innerHTML=`<div class="top"><b>Sentence ${i+1} of ${N}</b><span class="meta">Score: ${score}</span></div>
+  board.innerHTML=`${i===0?howRow("sb",all.length):""}<div class="top"><b>Sentence ${i+1} of ${N}</b><span class="meta">Score: ${score}</span></div>
   <p class="meta" style="margin:0">Make this sentence in Chinese:</p><div class="sb-en">${esc(w.exen)}</div>
   <div class="slot" id="slot" aria-label="Your sentence"></div><div class="tiles" id="tiles">${order.map(k=>`<button class="tile zh" data-k="${k}">${esc(ans[k])}</button>`).join("")}</div>
   <div class="row"><button class="main" id="chk" disabled>Check</button><button id="clr">Start again</button></div><div class="fb" id="fb"></div><div class="row" id="nx"></div>`;
+  if(i===0)bindHow("sb",buildGame);
   const slot=board.querySelector("#slot"),tiles=board.querySelector("#tiles"),chk=board.querySelector("#chk");
   const draw=()=>{slot.innerHTML=picked.map((k,j)=>`<button class="tile zh" data-j="${j}">${esc(ans[k])}</button>`).join("");tiles.querySelectorAll(".tile").forEach(b=>b.classList.toggle("used",picked.includes(+b.dataset.k)));chk.disabled=picked.length!==ans.length};
   tiles.onclick=e=>{const b=e.target.closest(".tile");if(!b||doneQ||b.classList.contains("used"))return;picked.push(+b.dataset.k);draw()};
