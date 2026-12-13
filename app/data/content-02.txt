@@ -1,0 +1,313 @@
+# Content for the study app, sets 13 to 24. Format: see content-01.txt.
+
+SET 13
+r 喝 + drink: 喝水 drink water, 喝茶 drink tea. 吃 is for food.
+r Meals: time word + 饭. 早饭 breakfast, 午饭 lunch, 晚饭 dinner.
+r 做饭 = make food = cook.
+p 曷 | he sound | he, gulp | An old word for why. It gives the sound he.
+p 乃 | nai sound | nai | An old drawing that gives the sound nai.
+p 平 | flat | flat, level, ping | A scale balanced flat. It gives the sound ping.
+p 故 | reason | reason, cause, old | Old 古 + a hand with a stick: a cause, a reason.
+w 喝 | drink, drinking | 你 喝 什么 ？ | What are you drinking?
+c 喝 | 口 曷 | A mouth 口 gulping, 曷 gives the sound he: drink.
+w 水 | water | 请 喝 水 ！ | Have some water, please!
+c 水 | - | Water flowing down the middle with drops on both sides. 氵 is its short form.
+w 茶 | tea | 您 喝 茶 吗 ？ | Would you like some tea?
+c 茶 | 艹 人 木 | Leaves 艹 on top, a person 人 under them, a tree 木 below: a person picking leaves from the tea tree.
+w 牛奶 | milk | 我 早上 喝 牛奶 。 | I drink milk in the morning.
+c 牛 | - | A cow's head with horns, seen from the front.
+c 奶 | 女 乃 | A woman 女 + 乃 for the sound nai: milk, and grandma (奶奶).
+w 水果 | fruit | 水果 很 好吃 。 | Fruit is tasty.
+c 果 | 田 木 | A tree 木 in a field 田, with round fruit on its branches.
+w 苹果 | apple, apples | 我 吃 一 个 苹果 。 | I'm eating an apple.
+c 苹 | 艹 平 | A plant 艹 + 平 for the sound ping: apple.
+w 做饭 | cook, make food | 谁 做饭 ？ | Who's cooking?
+c 做 | 亻 故 | A person 亻 who does things for a reason 故: do, make.
+w 早饭 | breakfast | 我 七 点 吃 早饭 。 | I eat breakfast at 7.
+w 午饭 | lunch | 午饭 吃 什么 ？ | What's for lunch?
+w 晚饭 | dinner, supper | 晚饭 我们 吃 饺子 。 | We're having dumplings for dinner.
+
+SET 14
+r Ask a price: 多少钱？ How much? Answer: 十块钱 (10 yuan).
+r 块 is spoken money, 元 is written money. Both mean yuan.
+r 买 mǎi (buy) dips. 卖 mài (sell) falls. Same sound, different tone: listen for it.
+p 买 | buy | buy | The top of 卖 without the 十: buy.
+p 戋 | small piles | small, piles, little | Two spears stacked: small, little bits.
+p 夬 | break off | break, break off | A hand breaking something off.
+p 二 | two | two, 2 | Two lines.
+p 贝 | shell; money | shell, money | A shell. Long ago shells were money.
+p 更 | change; more | change, more | A hand changing something.
+p 召 | call | call, summon | A knife 刀 over a mouth 口: calling someone over.
+p 亠 | lid | lid, top, hat | A dot over a line: a lid.
+p 巾 | cloth | cloth, towel | A cloth hanging down.
+w 买 | buy, buying | 你 买 什么 ？ | What are you buying?
+c 买 | - | A net over money: buying. Remember: 买 has no 十 on top.
+w 卖 | sell, selling | 他们 卖 什么 ？ | What do they sell?
+c 卖 | 十 买 | Buy 买 with ten 十 on top: you have more, so you sell.
+w 钱 | money, cash | 多少 钱 ？ | How much is it?
+c 钱 | 钅 戋 | Metal 钅 coins in little piles 戋: money.
+w 块 | yuan, piece, kuai | 十 块 钱 。 | Ten yuan.
+c 块 | 土 夬 | Earth 土 broken off 夬: a lump, a piece. Also a yuan.
+w 元 | yuan | 一百 元 | 100 yuan
+c 元 | 二 儿 | Two lines 二 over legs 儿: the head, the first. In money: one yuan.
+w 贵 | expensive, dear | 很 贵 ！ | It's expensive!
+c 贵 | 中 一 贝 | The middle 中 of a line 一 over a shell 贝 of money: expensive.
+w 便宜 | cheap | 苹果 很 便宜 。 | Apples are cheap.
+c 便 | 亻 更 | A person 亻 changing 更 things to make life easy. In 便宜: cheap.
+c 宜 | 宀 且 | Things stacked 且 neatly under a roof 宀: suitable. In 便宜: cheap.
+w 东西 | thing, things, stuff | 你 买 什么 东西 ？ | What are you buying?
+c 东 | - | The sun rising behind a tree: east. 东西 (east-west) means stuff.
+c 西 | - | A bird settling in its nest at sunset: west.
+w 商店 | shop, store | 我们 去 商店 吧 ！ | Let's go to the shop!
+c 商 | - | A tall stall with a roof and goods inside: trade, business.
+c 店 | 广 占 | A shelter 广 where you take a spot 占 to sell things: a shop. 占 gives the sound dian.
+w 超市 | supermarket | 超市 的 水果 很 便宜 。 | Fruit at the supermarket is cheap.
+c 超 | 走 召 | Go 走 when you're called 召, rushing past everyone: go beyond, super.
+c 市 | 亠 巾 | A lid 亠 over a cloth 巾 hung up as a sign: a market, a city.
+
+SET 15
+r 有 = have. The "not" form is 没有, never 不有.
+r 不 = don't, won't (now or later). 没 = didn't (past). 我不吃 I don't eat. 我没吃 I didn't eat.
+r 太…了 = too…: 太贵了！ Too expensive!
+r 了 after a verb = it happened: 我吃了。 I've eaten.
+r 和 joins nouns only: 我和你 you and me. It doesn't join sentences.
+p 覀 | cover | cover, hips | A lid with legs. In 要, think hands on hips.
+p 壴 | drum | drum | A drum on a stand.
+p 爫 | claw hand | hand, claw | A hand reaching down from above.
+p 冖 | cover | cover, lid | A cloth cover with no dot.
+p 友 | friend | friend | Two hands joined: friend.
+p 禾 | grain | grain, rice plant, crop | A rice plant with its head drooping.
+p 丶 | dot | dot | One small dot.
+w 要 | want, need, will | 我 要 一 个 苹果 。 | I want an apple.
+c 要 | 覀 女 | A woman 女 with her hands on her hips 覀: I want it!
+w 想 | want to, would like, think, miss | 我 想 喝 茶 。 | I'd like to drink tea.
+c 想 | 木 目 心 | Your eye 目 looks at a tree 木 and your heart 心 wants it. You think about it and want it.
+w 喜欢 | like | 我 喜欢 吃 饺子 。 | I like eating dumplings.
+c 喜 | 壴 口 | Beating a drum 壴 and singing 口: happy, to like.
+c 欢 | 又 欠 | A hand 又 waving and an open mouth 欠 laughing: happy.
+w 爱 | love | 妈妈 ， 我 爱 你 ！ | Mum, I love you!
+c 爱 | 爫 冖 友 | A hand 爫 bringing a friend 友 in under the cover 冖: love.
+w 有 | have, has, there is | 你 有 钱 吗 ？ | Do you have money?
+c 有 | 月 | A hand (the top strokes) holding a piece of meat 月: to have.
+w 没有 | dont have, not have, there isnt, didnt | 我 没有 时间 。 | I don't have time.
+w 和 | and, with | 我 喜欢 茶 和 牛奶 。 | I like tea and milk.
+c 和 | 禾 口 | Grain 禾 for every mouth 口: peace, together, and.
+w 太 | too, too much | 太 贵 了 ！ | Too expensive!
+c 太 | 大 丶 | Big 大 with an extra dot 丶: even bigger, too much.
+w 一点儿 | a little, a bit, a little bit | 我 要 一点儿 水 。 | I'd like a little water.
+w 了 | done, happened, finished | 我 吃 饭 了 。 | I've eaten.
+c 了 | - | A child wrapped up with no arms out: finished, done.
+
+SET 16
+r Describing words don't need 是: 她很漂亮。 She is pretty. Not 她是漂亮.
+r 很 often just links the words: 他很高 He's tall. Without 很 it sounds like you're comparing.
+r 多大？ asks age or size: 你多大？ How old are you?
+p 亲 | close family | relative, close, dear | Standing over a tree: close family.
+p 斤 | axe | axe | An axe chopping.
+p 直 | straight | straight | An eye 目 looking straight ahead.
+p 尚 | high | high, still, esteem | Air rising from a window: high.
+p 票 | ticket | ticket | A slip of paper under a cover: a ticket.
+w 大 | big, large, old | 你 多 大 ？ | How old are you?
+w 小 | small, little, young | 我 妹妹 很 小 。 | My little sister is very young.
+w 多 | many, much, a lot, lots | 人 很 多 。 | There are lots of people.
+w 少 | few, little, less | 钱 太 少 了 ！ | Too little money!
+w 新 | new | 我 有 新 朋友 。 | I have a new friend.
+c 新 | 亲 斤 | Wood 亲 freshly chopped with an axe 斤: new.
+w 真 | really, real, true | 真 好吃 ！ | Really tasty!
+c 真 | 直 八 | Standing straight 直 on two legs 八: real, true.
+w 非常 | very, extremely | 我 非常 高兴 。 | I'm very happy.
+c 非 | - | Two wings back to back, pointing away from each other: not.
+c 常 | 尚 巾 | A cloth 巾 hung up high 尚 every day: often, usual. 非常 = not usual = very.
+w 漂亮 | pretty, beautiful | 你 姐姐 很 漂亮 。 | Your older sister is pretty.
+c 漂 | 氵 票 | A ticket 票 floating on the water 氵. In 漂亮: pretty.
+c 亮 | - | A tall lamp with a roof and a flame: bright, shining.
+w 好看 | good-looking, nice, pretty | 她 很 好看 。 | She's good-looking.
+c 看 | 手 目 | A hand 手 over your eye 目 to block the sun, so you can look far.
+
+SET 17
+r 这 this, 那 that, 哪 which? Add a counting word before the noun: 这个人 this person.
+r 那 nà (falls) = that. 哪 nǎ (dips) = which? Only the tone is different.
+r 些 makes it plural: 这些 these, 那些 those, 哪些 which ones.
+p 文 | writing | writing, text, culture | A person with a pattern on their chest: writing.
+p 那 | that | that | A town far away: that.
+p 此 | this | this, here | A foot next to a person: this spot.
+w 这 | this | 这 是 什么 ？ | What is this?
+c 这 | 辶 文 | Walking 辶 up to the writing 文 right here: this.
+w 那 | that | 那 是 我 妈妈 。 | That's my mum.
+c 那 | 阝 | Something far off in the next town 阝: that.
+w 哪 | which | 哪 天 ？ 明天 吗 ？ | Which day? Tomorrow?
+c 哪 | 口 那 | A mouth 口 asking about that 那 one: which?
+w 这个 | this one, this | 这个 多少 钱 ？ | How much is this one?
+w 那个 | that one, that | 我 要 那个 。 | I want that one.
+w 哪个 | which one, which | 你 喜欢 哪个 ？ | Which one do you like?
+w 这些 | these | 这些 是 我 的 朋友 。 | These are my friends.
+c 些 | 此 二 | This 此 and two 二 more: a few, some.
+w 那些 | those | 那些 苹果 很 便宜 。 | Those apples are cheap.
+w 哪些 | which ones, which | 你 喜欢 哪些 菜 ？ | Which dishes do you like?
+w 些 | some, a few | 多 吃 些 ！ | Eat a bit more!
+
+SET 18
+r 在 + place = be at: 我在超市。 I'm at the supermarket.
+r Where is it? Put 哪儿 where the answer goes: 你在哪儿？ Where are you?
+r 这儿 and 这里 both mean here. 儿 is more northern, 里 more southern. Same for there and where.
+r 住在 + place = live in: 你住在哪儿？ Where do you live?
+p 主 | master | master, owner, host | A lamp with a flame on top: the master of the house.
+w 这儿 | here | 我 在 这儿 ！ | I'm here!
+w 那儿 | there | 你 在 那儿 吗 ？ | Are you there?
+w 哪儿 | where | 你 在 哪儿 ？ | Where are you?
+w 这里 | here | 这里 的 菜 很 好吃 。 | The food here is good.
+c 里 | 田 土 | A field 田 on the earth 土. The village sits inside the fields: inside.
+w 那里 | there | 那里 有 很 多 人 。 | There are lots of people there.
+w 哪里 | where | 超市 在 哪里 ？ | Where's the supermarket?
+w 这边 | this side, over here | 我 在 这边 。 | I'm over here.
+c 边 | 辶 力 | Walk 辶 with all your strength 力 until you reach the side, the edge.
+w 那边 | that side, over there | 商店 在 那边 。 | The shop is over there.
+w 在 | be at, at, in | 我 在 超市 。 | I'm at the supermarket.
+w 住 | live, stay | 你 住 在 哪儿 ？ | Where do you live?
+c 住 | 亻 主 | A person 亻 who is the master 主 of the house: live, stay.
+
+SET 19
+r Place words go after the thing: 超市里 in the supermarket, 外国 abroad.
+r 上 and 下 also mean last and next: 上个月 last month, 下个月 next month.
+r 前 front, before. 后 back, after. 三天后 = in three days.
+p 卜 | crack | crack, fortune | A crack in a bone, read to tell the future.
+p 玉 | jade | jade, treasure | 王 with a dot: jade, treasure.
+w 上 | on, above, up, last | 上 个 月 是 三月 。 | Last month was March.
+w 下 | under, below, down, next | 下 个 星期 见 ！ | See you next week!
+w 前 | front, before, ago | 三 年 前 我 十 岁 。 | Three years ago I was 10.
+c 前 | 丷 一 月 刂 | A boat 月 pushing forward with an oar 刂, under two drops 丷 and a line 一: front, ahead.
+w 后 | back, after, behind | 三 天 后 见 ！ | See you in three days!
+c 后 | 口 | A person sitting at the back, giving orders with their mouth 口: back, after.
+w 里 | inside, in | 超市 里 人 很 多 。 | There are lots of people in the supermarket.
+w 外 | outside, foreign | 他 是 外国 人 。 | He's a foreigner.
+c 外 | 夕 卜 | Telling fortunes 卜 in the evening 夕, outside: outside, foreign.
+w 外边 | outside | 外边 有 很 多 人 。 | There are lots of people outside.
+w 边 | side | 你 在 哪 边 ？ | Which side are you on?
+w 中国 | china | 我 喜欢 中国 菜 。 | I like Chinese food.
+c 国 | 囗 玉 | Jade 玉 treasure inside a border 囗: a country.
+w 国 | country, nation | 你 是 哪 国 人 ？ | Which country are you from?
+
+SET 20
+r 去 + place = go to: 我去超市。 I'm going to the supermarket.
+r 来 = come (towards me). 去 = go (away from me).
+r 坐 + vehicle = go by: 坐火车 by train, 坐飞机 by plane. But 开车 = to drive.
+r 到 = arrive: 我到了！ I'm here!
+p 至 | arrive | arrive, reach | An arrow landing on the ground.
+p 廾 | two hands | two hands, hands | Two hands held up together.
+p 几 | small table | table, small table, how many | A small table on two legs.
+w 去 | go | 你 去 哪儿 ？ | Where are you going?
+w 来 | come | 你 来 吗 ？ | Are you coming?
+c 来 | - | A wheat plant. Long ago people said grain came from heaven: come.
+w 回 | go back, return, back | 他 明天 回 中国 。 | He goes back to China tomorrow.
+c 回 | 囗 口 | A small box 口 inside a big box 囗. Going round and round, back to where you started.
+w 到 | arrive, reach, to | 我 到 了 ！ | I'm here! (I've arrived)
+c 到 | 至 刂 | You arrive 至 with a knife 刂 at your side: arrived.
+w 坐 | sit, take, by | 请 坐 ！ | Please sit down!
+c 坐 | 人 人 土 | Two people 人 人 on the ground 土, sitting down.
+w 车 | car, vehicle | 你 的 车 很 漂亮 。 | Your car is beautiful.
+c 车 | - | A cart seen from above: two wheels and an axle. Car.
+w 开车 | drive, driving | 谁 开车 ？ | Who's driving?
+c 开 | 一 廾 | Two hands 廾 lifting the bar 一 off the door: open, start, drive.
+w 出租车 | taxi, cab | 我们 坐 出租车 吧 ！ | Let's take a taxi!
+c 出 | - | A plant pushing up out of a box: out, go out.
+c 租 | 禾 且 | Grain 禾 stacked 且 up to pay the rent: rent.
+w 火车 | train | 我 坐 火车 去 。 | I'm going by train.
+c 火 | - | Flames rising from a fire: fire.
+w 飞机 | plane, airplane, aeroplane | 飞机 几 点 到 ？ | What time does the plane arrive?
+c 飞 | - | A bird spreading its wings: fly.
+c 机 | 木 几 | A wooden 木 table 几 with moving parts: a machine. 飞机 = flying machine.
+
+SET 21
+r 店 = shop. 饭店 = restaurant (or hotel), 书店 = bookshop.
+r 院 = a big building with a yard: 医院 hospital, 电影院 cinema.
+r 找 = look for: 你找谁？ Who are you looking for?
+p 匸 | box | box | A box open on one side.
+p 矢 | arrow | arrow | An arrow with its feathers.
+p 景 | view | view, scenery | The sun over a city: a view.
+p 彡 | rays | rays, hair, lines | Three slanted strokes: light rays or hair.
+p 户 | door | door, household | One leaf of a door.
+w 医院 | hospital | 医院 在 哪儿 ？ | Where's the hospital?
+c 医 | 匸 矢 | An arrow 矢 in a box 匸: the doctor takes it out. Medicine, doctor.
+c 院 | 阝 宀 元 | A town 阝 with roofs 宀 around a yard: a big building. 元 gives the sound yuan.
+w 饭店 | restaurant, hotel | 这 个 饭店 的 菜 很 好吃 。 | This restaurant's food is good.
+w 书店 | bookshop, bookstore | 我 去 书店 买 书 。 | I'm going to the bookshop to buy books.
+c 书 | - | A hand holding a brush, writing a book.
+w 电影院 | cinema, movie theater | 我们 去 电影院 吧 ！ | Let's go to the cinema!
+c 电 | - | Lightning flashing out of a cloud: electricity.
+c 影 | 景 彡 | A view 景 with light rays 彡: a shadow, an image, a film.
+w 公司 | company, office | 我 爸爸 在 公司 。 | My dad's at work.
+c 公 | 八 厶 | Splitting 八 what's private 厶 to share it: public. 公司 = company.
+c 司 | 口 | A person raising an arm and giving orders with their mouth 口: manage.
+w 店 | shop, store | 这 个 店 卖 什么 ？ | What does this shop sell?
+w 房间 | room | 你 的 房间 很 大 。 | Your room is big.
+c 房 | 户 方 | A door 户 + 方 for the sound fang: a room, a house.
+w 找 | look for, search, find | 你 找 谁 ？ | Who are you looking for?
+c 找 | 扌 戈 | A hand 扌 with a spear 戈, out searching: look for. Careful: 我 looks almost the same.
+w 家 | home, family, house | 我 在 家 。 | I'm at home.
+
+SET 22
+r 学 = study. Add 大, 中 or 小: 大学 university, 中学 secondary school, 小学 primary school.
+r Add 生 for the student: 大学生, 中学生, 小学生.
+r 上学 = go to school. Here 上 means "attend".
+p ⺍ | little strokes | dots, little | Three little strokes.
+w 学校 | school | 我们 的 学校 很 大 。 | Our school is big.
+c 学 | ⺍ 冖 子 | Little hands ⺍ over a roof 冖, a child 子 inside: a child studying.
+c 校 | 木 交 | Wooden 木 desks where people swap 交 ideas: school. 交 gives the sound jiao/xiao.
+w 大学 | university, college | 我 哥哥 上 大学 了 。 | My brother has started university.
+w 中学 | secondary school, middle school, high school | 我 妹妹 上 中学 。 | My younger sister goes to secondary school.
+w 小学 | primary school, elementary school | 他 的 孩子 上 小学 。 | His child goes to primary school.
+w 学生 | student, pupil | 你 是 学生 吗 ？ | Are you a student?
+w 大学生 | university student, college student | 我 是 大学生 。 | I'm a university student.
+w 中学生 | secondary school student, high school student | 她 是 中学生 。 | She's a secondary school student.
+w 小学生 | primary school pupil, pupil | 小学生 几 点 上学 ？ | What time do primary pupils go to school?
+w 同学 | classmate | 他 是 我 的 同学 。 | He's my classmate.
+c 同 | 冂 一 口 | Under one frame 冂, one 一 mouth 口: everyone saying the same thing. Same, together.
+w 上学 | go to school | 我 七 点 上学 。 | I go to school at 7.
+
+SET 23
+r 上课 = class starts, have class. 下课 = class ends.
+r 本 counts books: 一本书 one book, 两本书 two books.
+r 读 = read (aloud). 读书 = read, study.
+p 与 | give | give, and | A hand giving something.
+p 卖 | sell | sell | Buy 买 with ten 十 on top: sell.
+w 学 | learn, study | 你 学 什么 ？ | What are you studying?
+w 学习 | study, learn | 我 很 喜欢 学习 。 | I really like studying.
+c 习 | 冫 | A bird's wing flapping, with two drops 冫: practising flying. Practise.
+w 课 | class, lesson | 今天 有 课 吗 ？ | Is there class today?
+c 课 | 讠 田 木 | Speech 讠 about fields 田 and trees 木: a teacher talking. A class, a lesson.
+w 上课 | have class, class starts, attend class | 我们 八 点 上课 。 | Our class starts at 8.
+w 下课 | class ends, finish class | 下课 了 ！ | Class is over!
+w 书 | book, books | 这 是 我 的 书 。 | This is my book.
+w 本 | measure word, counting word for books | 我 买 了 两 本 书 。 | I bought two books.
+c 本 | 木 一 | A tree 木 with a line 一 marking its root: root, origin. It also counts books.
+w 读 | read, read aloud, study | 请 你 读 。 | Please read it (aloud).
+c 读 | 讠 卖 | Speech 讠 + sell 卖: reading out loud like a seller calling out.
+w 读书 | read, study | 他 在 大学 读书 。 | He studies at university.
+w 写 | write, writing | 你 写 什么 ？ | What are you writing?
+c 写 | 冖 与 | A cover 冖 over a hand giving 与 out words: write.
+
+SET 24
+r 汉语 and 中文 both mean Chinese. 汉语 is more the spoken language, 中文 also covers writing.
+r 说 + language: 说中文 speak Chinese.
+r 问 = ask. 问题 = a question, or a problem.
+p 吾 | I (old) | i, me | Five 五 over a mouth 口: an old word for I.
+p 兑 | swap | swap, exchange | A person 儿 with an open mouth 口 under two drops.
+p 舌 | tongue | tongue | A tongue sticking out of a mouth 口.
+p 是 | to be | be, is, yes | The sun over something straight: it is so.
+p 页 | head; page | head, page | A head on a body. Also a page.
+w 汉语 | chinese, chinese language, mandarin | 我 学习 汉语 。 | I study Chinese.
+c 汉 | 氵 又 | A river 氵 and a hand 又: the Han river, Chinese.
+c 语 | 讠 吾 | The speech 讠 of me 吾: language.
+w 中文 | chinese, chinese language | 你 说 中文 吗 ？ | Do you speak Chinese?
+c 文 | - | A person with a pattern on their chest: writing, language.
+w 汉字 | chinese character, chinese characters, character | 汉字 很 漂亮 。 | Chinese characters are beautiful.
+w 字 | character, word, written word | 这 个 字 是 什么 ？ | What's this character?
+w 说 | speak, say, talk | 你 说 什么 ？ | What did you say?
+c 说 | 讠 兑 | Speech 讠 out of an open mouth 兑: speak, say.
+w 说话 | talk, speak | 他 不 说话 。 | He doesn't talk.
+c 话 | 讠 舌 | Speech 讠 from the tongue 舌: words, talk.
+w 听 | listen, hear | 我 听 老师 说 。 | I listen to the teacher.
+c 听 | 口 斤 | A mouth 口 talking and an ear shaped like an axe 斤: listen.
+w 问 | ask | 我 问 老师 。 | I'll ask the teacher.
+w 问题 | question, problem | 我 有 一 个 问题 。 | I have a question.
+c 题 | 是 页 | 是 + a head 页: a question on your head. Problem, question.

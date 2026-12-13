@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSK 2 Study</title>
+<meta name="claude:search" content="A Mandarin study app for the new HSK 2 exam with all 52 word sets, about 500 words. Learn mode shows each set's new character pieces with memory stories, grammar rules and word cards with tone-coloured pinyin, audio, example sentences and every character broken into parts. Practice mode lets you tick any mix of sets and play a listening check, a tap-and-type character grid, type the meaning, a sentence builder and a pieces grid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap&text=__CJK1__">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap&text=__CJK2__">
+<style>
+/* VOICE everyday study, clear and calm, one set a day
+   IDEA a Chinese exercise book: red practice squares, tone colours like a teacher's pen
+   PICTURE the word cards themselves, each character in a red tian-zi-ge square
+   COLOUR exercise-book red header, white page, ink; tones red, orange, green, blue
+   TYPE Noto Serif SC for characters + Fira Sans for text
+   LAYOUT red title band with Learn / Practice switch; one column of sections; cards in two columns on wide screens */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131315);--ink:light-dark(#17171a,#ecebe8);--soft:light-dark(#5d5d66,#a6a5ad);--line:light-dark(#e6e2df,#2c2c31);--card:light-dark(#ffffff,#1b1b1e);--red:light-dark(#c62a1f,#8e1d16);--grid:light-dark(#e7a39d,#7a3a35);--tint:light-dark(#fbf1f0,#24191a);--ok:light-dark(#15803d,#4ade80);--bad:light-dark(#c62a1f,#ff6b5e);--sel:light-dark(#2563eb,#7aa7ff);--t1:light-dark(#d4281c,#ff6b5e);--t2:light-dark(#c25e00,#ffa94d);--t3:light-dark(#15803d,#4ade80);--t4:light-dark(#2457c5,#7aa7ff);--t0:light-dark(#6b6b73,#a6a5ad)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+.zh{font-family:"Noto Serif SC","Songti SC","SimSun",serif}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+header{background:var(--red);color:#fff}
+header h1{font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
+header p{margin:0 0 14px;max-width:66ch;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lc{min-height:44px;border-radius:999px;border:1.5px solid #fff;background:transparent;color:#fff;font:600 15px "Fira Sans",sans-serif;padding:0 16px;cursor:pointer}
+.lc[aria-pressed=true]{background:#fff;color:#a3221a}
+.lc:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.tog{display:inline-flex;align-items:center;gap:8px;font-weight:600;cursor:pointer;min-height:44px}
+.tog input{width:20px;height:20px;accent-color:#fff}
+#voice{margin-top:14px;background:#fff;color:#17171a;border-radius:8px;padding:12px 14px;display:none;max-width:70ch}
+h2{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
+h3{font-size:19px;margin:0 0 8px}
+.lead{color:var(--soft);margin:0 0 16px;max-width:72ch}
+.meta,.num{color:var(--soft);font-size:14px}
+button{font:600 16px/1 "Fira Sans",system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:hover{background:color-mix(in srgb,var(--ink) 7%,var(--card))}
+button:focus-visible{outline:3px solid var(--sel);outline-offset:2px}
+button.main{background:var(--ink);color:var(--bg)}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ic{width:0;height:0;border-left:10px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.playing .ic{border:0;width:10px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}
+.sec{border-top:1px solid var(--line)}
+/* set picker */
+.picker{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.picker select{font:600 17px "Fira Sans",sans-serif;min-height:46px;border-radius:10px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);padding:0 12px;max-width:100%}
+.donebox{display:inline-flex;align-items:center;gap:8px;font-weight:600;min-height:44px;cursor:pointer}
+.donebox input{width:20px;height:20px;accent-color:var(--ok)}
+/* tones */
+.tones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:640px}
+.tone{min-height:72px;border-radius:12px;flex-direction:column;gap:4px;font-weight:400}
+.tone b{font-size:22px}
+/* pieces */
+.pcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.pc{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start}
+.sq{aspect-ratio:1;border:2px solid var(--grid);display:grid;place-items:center;border-radius:4px;background:linear-gradient(var(--grid),var(--grid)) center/100% 1px no-repeat,linear-gradient(var(--grid),var(--grid)) center/1px 100% no-repeat,var(--card)}
+.pc .sq{width:72px}.pc .sq span{font-size:44px;line-height:1;color:var(--red);font-weight:700}
+.pn{font-size:19px;font-weight:700;line-height:1.2}
+.pc p{margin:4px 0 0;font-size:15px}
+.pc .used{font-size:13px;color:var(--soft);margin-top:4px}
+/* rules */
+.rules{margin:0;padding-left:20px;max-width:78ch}
+.rules li{margin:6px 0}
+.rules .zh{font-size:1.15em}
+/* word cards */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;align-content:start}
+.box{width:120px;aspect-ratio:1;border:2px solid var(--grid);border-radius:4px;display:grid;place-items:center;background:linear-gradient(var(--grid),var(--grid)) center/100% 1px no-repeat,linear-gradient(var(--grid),var(--grid)) center/1px 100% no-repeat,var(--card)}
+.box span{font-size:72px;font-weight:700;line-height:1}
+.box.w2 span{font-size:46px}.box.w3 span{font-size:32px}.box.w4 span{font-size:24px}
+.wl{display:inline-block;background:var(--red);color:#fff;border-radius:999px;font-size:12px;font-weight:600;padding:2px 9px;margin-left:8px}
+.py{font-size:22px;font-weight:600;margin:2px 0}
+.mean{font-size:18px;margin-bottom:8px}
+.full{grid-column:1/-1}
+.parts{background:var(--tint);border-radius:10px;padding:10px 12px;font-size:15px}
+.parts div+div{margin-top:6px}
+.parts .zh{font-size:1.2em}
+.parts b.zh{font-size:22px}
+.ex{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
+.ex .cn{font-size:22px}
+.ex .p{font-size:16px}
+.ex .en{font-size:15px;color:var(--soft)}
+.new{font-size:13px;color:var(--soft);margin-top:4px}
+.tn1{color:var(--t1)}.tn2{color:var(--t2)}.tn3{color:var(--t3)}.tn4{color:var(--t4)}.tn0{color:var(--t0)}
+body.nopy .py,body.nopy .ex .p,body.nopy .py2{filter:blur(6px);cursor:pointer;user-select:none}
+body.nopy .py.peek,body.nopy .ex .p.peek{filter:none}
+body.nopy .opt .py2{display:none}
+body.hide .mean,body.hide .ex .en{filter:blur(6px);cursor:pointer}
+body.hide .mean.peek,body.hide .ex .en.peek{filter:none}
+/* practice */
+.setgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:6px;max-width:760px}
+.sc{min-height:44px;padding:0;border-radius:10px;font-size:15px}
+.sc[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.sc.done{box-shadow:inset 0 -4px 0 var(--ok)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.tabs button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.board{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:clamp(14px,3vw,26px);min-height:360px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:12px;align-items:baseline}
+.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0;max-width:760px}
+.opt{min-height:92px;border-radius:12px;flex-direction:column;gap:6px;padding:8px}
+.opt .zh{font-size:30px;font-weight:700}
+.opt .py2{font-weight:400;font-size:15px}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--card))}
+.fb{min-height:44px;font-size:17px;max-width:72ch}
+.ok{color:var(--ok)}.no{color:var(--bad)}
+.score{font-size:clamp(40px,7vw,60px);font-weight:700;line-height:1}
+.miss{margin:8px 0 0;padding-left:20px}
+.miss .zh{font-size:20px}
+.q{display:flex;flex-direction:column;align-items:center;gap:8px;margin:4px 0 12px;text-align:center}
+.big{width:150px}.big span{font-size:96px;font-weight:700;line-height:1}
+.big.w2 span{font-size:60px}.big.w3 span{font-size:42px}.big.w4 span{font-size:32px}
+.one{max-width:560px;margin:0 auto;display:grid;gap:8px}
+.one label{font-weight:600}
+.one input,#gin{width:100%;font:18px "Fira Sans",sans-serif;min-height:50px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink)}
+.one input:focus,#gin:focus{outline:3px solid var(--sel);outline-offset:1px}
+input.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--bg))}
+input.wrong,#gin.shake{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--bg))}
+.center{max-width:560px;margin:0 auto}
+.why{background:var(--tint);border-radius:10px;padding:8px 12px;margin-top:10px;font-size:15px}
+.gtop{position:sticky;top:0;z-index:2;background:var(--card);display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:10px 0;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.gtop #gin{flex:1 1 220px;width:auto}
+.gsel{width:60px;flex:none}.gsel .zh{font-size:34px;font-weight:700;line-height:1}
+.gsel.w2 .zh{font-size:22px}.gsel.w3 .zh,.gsel.w4 .zh{font-size:15px}
+.gstat{display:flex;flex-direction:column;align-items:flex-end}
+.gstat b{font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.gc{border:1.5px solid var(--line);border-radius:12px;padding:8px 4px;text-align:center;min-height:104px;flex-direction:column;gap:4px;font-weight:400}
+.gc .zh{font-size:38px;font-weight:700;line-height:1.1}
+.gc.w2 .zh{font-size:28px}.gc.w3 .zh{font-size:22px}.gc.w4 .zh{font-size:17px}
+.gc small{font-size:13px;line-height:1.2;min-height:16px}
+.gc.cur{border-color:var(--sel);border-width:3px;background:color-mix(in srgb,var(--sel) 10%,var(--card))}
+.gc.got{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.gc.gm{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
+.sz[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+/* sentence builder */
+.sb-en{font-size:20px;font-weight:600;margin:4px 0 14px}
+.slot{min-height:64px;border:2px dashed var(--line);border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.slot.good{border-style:solid;border-color:var(--ok)}
+.slot.bad{border-style:solid;border-color:var(--bad)}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tile{min-height:52px;border-radius:10px;padding:0 14px;font-size:24px;font-weight:700}
+.tile.zh{font-family:"Noto Serif SC","Songti SC","SimSun",serif}
+.tile.used{visibility:hidden}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.card{grid-template-columns:minmax(0,1fr)}.box{width:104px}.tones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.shake{animation:none}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>HSK 2 Study</h1>
+<p id="sub">All 52 sets. Learn one set at a time, then practise any mix of sets.</p>
+<div class="chips" role="group" aria-label="View"><button class="lc" data-v="learn">Learn</button><button class="lc" data-v="practice">Practice</button>
+<label class="tog"><input type="checkbox" id="showpy"> Show pinyin</label><label class="tog"><input type="checkbox" id="hide"> Hide English</label></div>
+<div id="voice" role="status"></div>
+</div></header>
+
+<main id="learn">
+<section class="band"><div class="in">
+<div class="picker"><button id="prev" aria-label="Previous set">‹</button><select id="setsel" aria-label="Choose a set"></select><button id="next" aria-label="Next set">›</button>
+<label class="donebox"><input type="checkbox" id="done"> I've done this set</label></div>
+<p class="meta" id="setinfo" style="margin:8px 0 0"></p>
+</div></section>
+<section class="band sec" id="piecesec"><div class="in">
+<h2>1. New pieces</h2>
+<p class="lead">Learn these first. Then every character in this set is made of pieces you know.</p>
+<div class="pcs" id="pieces"></div>
+</div></section>
+<section class="band sec"><div class="in">
+<h2>2. Rules for this set</h2>
+<ul class="rules" id="rules"></ul>
+<details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600">Hear the 4 tones</summary>
+<div class="tones" style="margin-top:10px" id="tones"></div></details>
+</div></section>
+<section class="band sec"><div class="in">
+<h2>3. The words</h2>
+<p class="lead">Pinyin is hidden: read the character, play the sound, then tap the blur to check. A red tag means the character is on the official writing list.</p>
+<div class="cards" id="cards"></div>
+<div class="row" style="margin-top:20px"><button class="main" id="gopr">Practise this set</button></div>
+</div></section>
+</main>
+
+<main id="practice" hidden>
+<section class="band"><div class="in">
+<h2>Choose sets</h2>
+<p class="lead">Tick one set or many. Every game below uses only the words from the sets you tick. A green line marks a set you've done.</p>
+<div class="row"><button id="seldone">Sets I've done</button><button id="selall">All</button><button id="selnone">None</button><span class="meta" id="selinfo"></span></div>
+<div class="setgrid" id="setgrid"></div>
+</div></section>
+<section class="band sec"><div class="in">
+<div class="tabs" role="group" aria-label="Games" id="tabs"></div>
+<div class="board" id="board" aria-live="polite"></div>
+</div></section>
+</main>
+
+<script>
+{
+const D=__DATA__;
+const SETS=D.sets,BYN={},CH=D.chars,PC=D.pieces;
+SETS.forEach(s=>{BYN[s.n]=s;s.words.forEach(w=>w.set=s.n)});
+const WL="爱八爸百半比边不茶打大地的点对多儿二分哥个工口国过还汉好和很后会几家间叫姐今男九可来了两六妈吗么没们名那你年七去人日三少上什生十时是书说四岁他她天同为文我五午习下小现写学要也一以有语月在长这中子女字作";
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const zh=t=>esc(t).replace(/([⺀-⿿㐀-鿿！-？、。]+)/g,'<span class="zh">$1</span>');
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const py=s=>s.map(([t,n])=>`<span class="tn${n}">${esc(t)}</span>`).join("");
+const pys=s=>s.map(([t,n],i)=>(i&&t[0]!=="~"?" ":"")+`<span class="tn${n}">${esc(t.replace("~",""))}</span>`).join("");
+const plain=s=>s.map(x=>x[0]).join("");
+const wsz=c=>c.length>=4?"w4":c.length===3?"w3":c.length===2?"w2":"";
+
+/* ---------- speech ---------- */
+const ss=window.speechSynthesis;let voice=null,run=0;const vbox=document.getElementById("voice");
+function vhelp(m){vbox.style.display="block";vbox.innerHTML=`<b>${m}</b><br>Add a Chinese voice, then reload. iPhone: Settings, Accessibility, Spoken Content, Voices, Chinese (China). Android: Settings, Google Text-to-speech, install Chinese (Mandarin). Windows: Settings, Time and language, Speech, Add voices, Chinese (Simplified, China). Mac: System Settings, Accessibility, Spoken Content, System voice, Manage voices. Or open this page in Chrome or Edge, which have a Chinese voice built in.`}
+function pickV(){if(!ss)return;const v=ss.getVoices();voice=v.find(x=>/^zh[-_]CN/i.test(x.lang))||v.find(x=>/^zh/i.test(x.lang)&&!/HK|TW|yue/i.test(x.lang))||v.find(x=>/^zh/i.test(x.lang))||null;if(v.length&&!voice)vhelp("No Chinese voice found on this device.");else if(voice)vbox.style.display="none"}
+if(!ss)vhelp("This browser can't play speech.");else{pickV();ss.addEventListener?.("voiceschanged",pickV)}
+if(ss){const un=()=>{try{ss.resume();const u=new SpeechSynthesisUtterance(" ");u.lang="zh-CN";u.volume=0;ss.speak(u)}catch(e){}};["pointerdown","touchend","keydown"].forEach(ev=>document.addEventListener(ev,un,{once:true,capture:true}))}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function say(t,rate){return new Promise(res=>{let d=false;const f=()=>{if(!d){d=true;res()}};try{ss.resume();const u=new SpeechSynthesisUtterance(t);u.lang="zh-CN";if(voice)u.voice=voice;u.rate=rate;u.onend=f;u.onerror=f;ss.speak(u);setTimeout(f,1500+t.length*900/rate)}catch(e){f()}})}
+async function play(text,btn,mode){if(!ss){vhelp("This browser can't play speech.");return}
+ const id=++run;ss.cancel();document.querySelectorAll(".playing").forEach(b=>b.classList.remove("playing"));btn?.classList.add("playing");await wait(60);
+ const seq=mode==="twice"?[.9,.9]:mode==="normal"?[1]:[.55,1];
+ for(let i=0;i<seq.length;i++){if(id!==run)return;if(i)await wait(mode==="twice"?900:400);if(id!==run)return;await say(text,seq[i])}
+ if(id===run)btn?.classList.remove("playing")}
+
+/* ---------- settings ---------- */
+const spy=document.getElementById("showpy"),hide=document.getElementById("hide");
+const setPy=on=>{spy.checked=on;document.body.classList.toggle("nopy",!on);store.set("hsk-showpy",on?"1":"0")};
+setPy(store.get("hsk-showpy","0")==="1");spy.onchange=()=>setPy(spy.checked);
+hide.checked=store.get("hsk-app-hide",false);document.body.classList.toggle("hide",hide.checked);
+hide.onchange=()=>{store.set("hsk-app-hide",hide.checked);document.body.classList.toggle("hide",hide.checked)};
+document.addEventListener("click",e=>{const el=e.target.closest(".py,.ex .p,.mean,.ex .en");if(el)el.classList.toggle("peek")});
+let done=new Set(store.get("hsk-app-done",[]));
+const saveDone=()=>store.set("hsk-app-done",[...done]);
+
+/* ---------- views ---------- */
+let view=store.get("hsk-app-view","learn");
+const vbtn=[...document.querySelectorAll(".lc[data-v]")];
+function showView(v){view=v;store.set("hsk-app-view",v);vbtn.forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
+ document.getElementById("learn").hidden=v!=="learn";document.getElementById("practice").hidden=v!=="practice";if(v==="practice")renderPractice()}
+vbtn.forEach(b=>b.onclick=()=>showView(b.dataset.v));
+
+/* ---------- learn ---------- */
+const sel=document.getElementById("setsel");
+sel.innerHTML=Array.from({length:52},(_,i)=>i+1).map(n=>BYN[n]?`<option value="${n}">Set ${n}: ${esc(BYN[n].title)}</option>`:`<option value="${n}" disabled>Set ${n}: coming soon</option>`).join("");
+let cur=store.get("hsk-app-set",1);if(!BYN[cur])cur=SETS[0].n;
+const TONES=[["妈","mā",1,"high and flat"],["麻","má",2,"rises"],["马","mǎ",3,"dips low"],["骂","mà",4,"falls hard"]];
+document.getElementById("tones").innerHTML=TONES.map(([c,p,n,l])=>`<button class="tone" data-c="${c}"><b class="tn${n}">${p}</b><span>${n}${["","st","nd","rd","th"][n]}: ${l}</span></button>`).join("");
+document.getElementById("tones").onclick=e=>{const b=e.target.closest(".tone");if(b)play(b.dataset.c,b,"slow")};
+function pieceName(k){return PC[k]?PC[k].n:k}
+function partsLine(c){const ci=CH[c];if(!ci)return "";
+ const left=ci.ps.length?ci.g.map((g,i)=>`<span class="zh">${esc(g)}</span> ${esc(pieceName(ci.ps[i]))}`).join(" + "):"one picture";
+ return `<div><b class="zh">${esc(c)}</b> = ${left}${ci.set!==cur?` <span class="meta">(from set ${ci.set})</span>`:""}. ${zh(ci.story)}</div>`}
+function renderLearn(){const s=BYN[cur];sel.value=cur;store.set("hsk-app-set",cur);
+ document.getElementById("done").checked=done.has(cur);
+ document.getElementById("setinfo").textContent=`${s.words.length} words.${s.gram?" Grammar: "+s.gram+".":""} Sets done: ${done.size} of 52.`;
+ const np=s.newp;document.getElementById("piecesec").hidden=!np.length;
+ document.getElementById("pieces").innerHTML=np.map(k=>{const p=PC[k],used=[...new Set(s.words.flatMap(w=>[...w.c]))].filter(c=>CH[c]&&CH[c].ps.includes(k));
+  return `<article class="pc"><div class="sq"><span class="zh">${esc(k)}</span></div><div><div class="pn">${esc(p.n)}</div><p>${zh(p.story)}</p>${used.length?`<div class="used">In this set: <span class="zh">${used.join(" ")}</span></div>`:""}</div></article>`}).join("");
+ document.getElementById("rules").innerHTML=s.rules.length?s.rules.map(r=>`<li>${zh(r)}</li>`).join(""):"<li>No new grammar. Focus on the words and their tones.</li>";
+ const seen=new Set();
+ document.getElementById("cards").innerHTML=s.words.map((w,i)=>{const chars=[...w.c].filter(c=>{if(seen.has(c))return false;seen.add(c);return true});
+  const wl=[...new Set([...w.c].filter(c=>WL.includes(c)))];
+  return `<article class="card"><div class="box zh ${wsz(w.c)}"><span>${esc(w.c)}</span></div>
+ <div><div class="num">Word ${i+1} of ${s.words.length}${wl.length?`<span class="wl">Writing list: ${wl.join(" ")}</span>`:""}</div><div class="py">${py(w.s)}</div><div class="mean">${esc(w.m)}</div>
+ <div class="row" style="margin:0"><button class="main" data-say="${i}"><span class="ic"></span>Slow, then normal</button></div></div>
+ <div class="full parts">${chars.map(partsLine).join("")}</div>
+ <div class="full ex"><div><div class="cn zh">${esc(w.ex)}</div><div class="p">${pys(w.exp)}</div><div class="en">${esc(w.exen)}</div>${w.nw.map(t=>`<div class="new">New word: ${zh(t)}</div>`).join("")}</div>
+ <button data-ex="${i}" aria-label="Play example sentence"><span class="ic"></span>Sentence</button></div></article>`}).join("");
+ document.getElementById("prev").disabled=!BYN[cur-1];document.getElementById("next").disabled=!BYN[cur+1]}
+document.getElementById("cards").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=BYN[cur];
+ if(b.dataset.say)play(s.words[+b.dataset.say].c,b,"slow");else if(b.dataset.ex)play(s.words[+b.dataset.ex].ex,b,"slow")});
+sel.onchange=()=>{cur=+sel.value;renderLearn();window.scrollTo({top:0})};
+document.getElementById("prev").onclick=()=>{if(BYN[cur-1]){cur--;renderLearn()}};
+document.getElementById("next").onclick=()=>{if(BYN[cur+1]){cur++;renderLearn()}};
+document.getElementById("done").onchange=e=>{e.target.checked?done.add(cur):done.delete(cur);saveDone();renderLearn()};
+document.getElementById("gopr").onclick=()=>{psel=new Set([cur]);store.set("hsk-app-sel",[...psel]);showView("practice");window.scrollTo({top:0})};
+
+/* ---------- answer checking (lenient) ---------- */
+const STOP=new Set(["and","or","to","a","an","the","for","of","be"]);
+const words=t=>String(t).toLowerCase().replace(/[’`]/g,"'").replace(/'/g,"").replace(/[^a-z0-9 ]+/g," ").split(" ").filter(w=>w&&!STOP.has(w));
+function lev(a,b){const m=a.length,n=b.length,d=[];for(let i=0;i<=m;i++){d[i]=[i];for(let j=1;j<=n;j++)d[i][j]=i?0:j}for(let i=1;i<=m;i++)for(let j=1;j<=n;j++){const c=a[i-1]===b[j-1]?0:1;d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[m][n]}
+const accW=w=>[...w.a,...String(w.m).replace(/\([^)]*\)/g,"").split(/[;,]/),w.m].map(x=>x.trim()).filter(Boolean);
+const accP=k=>[...PC[k].acc,...PC[k].n.split(/[;,]/),PC[k].n].map(x=>x.trim()).filter(Boolean);
+function check(typed,acc){const tw=words(typed);if(!tw.length)return {ok:false,empty:true};const phr=acc.map(a=>words(a).join(" ")).filter(Boolean),t=tw.join(" ");
+ if(phr.includes(t))return {ok:true};const near=phr.find(a=>a.length>=4&&lev(a,t)<=1);if(near)return {ok:true,spell:near};
+ const tok=new Set(phr.filter(a=>!a.includes(" ")));words(acc[acc.length-1]).forEach(w=>tok.add(w));
+ const sp=[];const all=tw.every(w=>{if(tok.has(w))return true;const k=[...tok].find(k=>k.length>=4&&lev(k,w)<=1);if(k){sp.push(k);return true}return false});
+ return all?{ok:true,spell:sp.join(" ")||undefined}:{ok:false}}
+const exact=(typed,acc)=>{const t=words(typed).join(" ");return !!t&&acc.map(a=>words(a).join(" ")).includes(t)};
+
+/* ---------- practice ---------- */
+let psel=new Set(store.get("hsk-app-sel",[1]).filter(n=>BYN[n]));
+let mode=store.get("hsk-app-mode","listen");
+const board=document.getElementById("board");
+const MODES=[["listen","Listening check"],["grid","Character grid"],["type","Type the meaning"],["build","Sentence builder"],["pieces","Pieces grid"]];
+const pool=()=>SETS.filter(s=>psel.has(s.n)).flatMap(s=>s.words);
+const ppool=()=>Object.keys(PC).filter(k=>psel.has(PC[k].set));
+const DECK={};
+function deck(key,items,n,id=x=>x.c){const m=new Map(items.map(x=>[id(x),x]));let q=(DECK[key]||[]).filter(k=>m.has(k));const out=[];
+ while(out.length<Math.min(n,m.size)){if(!q.length)q=shuf([...m.keys()].filter(k=>!out.includes(k)));out.push(q.shift())}DECK[key]=q;return out.map(k=>m.get(k))}
+const sig=()=>[...psel].sort((a,b)=>a-b).join(",");
+function renderPractice(){
+ document.getElementById("setgrid").innerHTML=Array.from({length:52},(_,i)=>i+1).map(n=>`<button class="sc${done.has(n)?" done":""}" data-n="${n}" aria-pressed="${psel.has(n)}" ${BYN[n]?"":"disabled"} title="${BYN[n]?esc(BYN[n].title):"coming soon"}">${n}</button>`).join("");
+ const p=pool();document.getElementById("selinfo").textContent=psel.size?`${psel.size} set${psel.size>1?"s":""}, ${p.length} words`:"No sets ticked";
+ document.getElementById("tabs").innerHTML=MODES.map(([k,t])=>`<button data-m="${k}" aria-pressed="${k===mode}">${t}</button>`).join("");
+ runMode()}
+document.getElementById("setgrid").onclick=e=>{const b=e.target.closest(".sc");if(!b)return;const n=+b.dataset.n;psel.has(n)?psel.delete(n):psel.add(n);store.set("hsk-app-sel",[...psel]);renderPractice()};
+document.getElementById("seldone").onclick=()=>{psel=new Set([...done].filter(n=>BYN[n]));store.set("hsk-app-sel",[...psel]);renderPractice()};
+document.getElementById("selall").onclick=()=>{psel=new Set(SETS.map(s=>s.n));store.set("hsk-app-sel",[...psel]);renderPractice()};
+document.getElementById("selnone").onclick=()=>{psel=new Set();store.set("hsk-app-sel",[]);renderPractice()};
+document.getElementById("tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;mode=b.dataset.m;store.set("hsk-app-mode",mode);renderPractice()};
+function runMode(){board.onkeydown=null;board._tok={};
+ if(!psel.size){board.innerHTML="<p>Tick at least one set above.</p>";return}
+ ({listen:listenGame,grid:gridGame,type:typeGame,build:buildGame,pieces:piecesGame})[mode]()}
+const later=(ms,f)=>{const t=board._tok;setTimeout(()=>{if(board._tok===t)f()},ms)};
+function finish(title,score,total,miss,again){board.innerHTML=`<div class="score">${score}/${total}</div><p style="font-size:18px;margin:8px 0 0">${title}</p>
+ ${miss.length?`<p style="margin:14px 0 0"><b>To review:</b></p><ul class="miss">${miss.join("")}</ul>`:"<p>No mistakes.</p>"}<div class="row"><button class="main" id="again">Play again</button></div>`;
+ board.querySelector("#again").onclick=again}
+const passMsg=(s,n)=>s>=Math.ceil(n*.8)?"Pass. 80% or more.":"Not yet. Aim for 80%. Look at the ones below, then play again.";
+const wline=w=>`<span class="zh">${esc(w.c)}</span> ${py(w.s)}, ${esc(w.m)} <span class="meta">(set ${w.set})</span>`;
+
+/* listening: hear it twice, pick from 4 with look-alike sounds */
+const tl=w=>plain(w.s).normalize("NFD").replace(/[̀-̄̌]/g,"").toLowerCase();
+const full=w=>plain(w.s).toLowerCase();
+function distractors(t,all){const tt=tl(t),tf=full(t);
+ const cand=all.filter(o=>o.c!==t.c&&full(o)!==tf);
+ const sc=o=>{const ot=tl(o);if(ot===tt)return 3;if(o.s.length===t.s.length&&lev(ot,tt)<=2)return 2;if(o.s.length===t.s.length)return 1;return 0};
+ const near=shuf(cand).sort((a,b)=>sc(b)-sc(a)).filter(o=>sc(o)>=2).slice(0,2);
+ const rest=shuf(cand.filter(o=>!near.includes(o)));const out=[...near];
+ for(const o of rest){if(out.length>=3)break;if(!out.some(x=>full(x)===full(o)))out.push(o)}return out}
+function listenGame(){const all=pool();if(all.length<4){board.innerHTML="<p>Tick sets with at least 4 words.</p>";return}
+ const N=Math.min(10,all.length),qs=deck("ls"+sig(),all,N);let i=0,score=0;const miss=[];
+ function ask(){const t=qs[i],opts=shuf([t,...distractors(t,all)]);let answered=false;board._tok={};
+  board.innerHTML=`<div class="top"><b>Question ${i+1} of ${N}</b><span class="meta">Score: ${score}</span></div>
+  <div class="row"><button class="main" id="rep"><span class="ic"></span>Play again (twice)</button></div>
+  <div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}"><span class="zh">${esc(o.c)}</span><span class="py2">${esc(plain(o.s))}</span></button>`).join("")}</div>
+  <div class="fb" id="fb"></div><div class="row" id="nx"></div>`;
+  const rep=board.querySelector("#rep");rep.onclick=()=>play(t.c,rep,"twice");play(t.c,rep,"twice");
+  board.querySelector(".opts").onclick=e=>{const b=e.target.closest(".opt");if(!b||answered)return;answered=true;const o=opts[+b.dataset.k],ok=o===t;
+   board.querySelectorAll(".opt").forEach((x,k)=>{if(opts[k]===t)x.classList.add("good")});const fb=board.querySelector("#fb");
+   if(ok){score++;fb.innerHTML=`<b class="ok">Right.</b> ${wline(t)}`}
+   else{b.classList.add("wrong");miss.push(`<li>You heard ${wline(t)}. You picked <span class="zh">${esc(o.c)}</span> ${py(o.s)}.</li>`);fb.innerHTML=`<b class="no">Wrong.</b> You heard ${wline(t)}. You picked <span class="zh">${esc(o.c)}</span> ${py(o.s)}, ${esc(o.m)}.`}
+   board.querySelector("#nx").innerHTML=`<button class="main" id="nb">${i<N-1?"Next question":"See my score"}</button>`;const nb=board.querySelector("#nb");nb.focus({preventScroll:true});
+   nb.onclick=()=>{i++;i<N?ask():finish(passMsg(score,N),score,N,miss,listenGame)}}}
+ board.innerHTML=`<p style="margin-top:0">Turn your sound on. Each word plays twice, like in the exam. Pick what you heard. The wrong options sound similar on purpose.</p><button class="main" id="go"><span class="ic"></span>Start listening check</button>`;
+ board.querySelector("#go").onclick=ask}
+
+/* grid: tap a word, type its meaning */
+function tapGrid(items,label,acc,show,sayIt,again,sizeKey){const N=items.length,found=new Set();let at=-1,over=false,wrong=0;board._tok={};
+ const size=store.get("hsk-app-gsize",20);
+ board.innerHTML=`<div class="top"><b>${label}</b><span class="meta">Tap one, then type what it means. Right answers turn green by themselves. Small typos: press Enter.</span></div>
+ <div class="row" style="margin:0 0 6px"><span class="meta">How many:</span>${[20,50,"all"].map(z=>`<button class="sz" data-s="${z}" aria-pressed="${z===size}">${z==="all"?"All":z}</button>`).join("")}<button id="gnew">New grid</button><button id="gup">Show answers</button></div>
+ <div class="gtop"><span class="sq gsel"><span class="zh" id="glab"></span></span><input id="gin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tap one first" aria-label="Meaning"><div class="gstat"><span class="num">Score</span><b id="gsc">0/${N}</b></div></div>
+ <div id="gres"></div><div class="ggrid">${items.map((x,k)=>`<button class="gc ${wsz(x.c)}" data-k="${k}"><span class="zh">${esc(x.c)}</span><small></small></button>`).join("")}</div>`;
+ const inp=board.querySelector("#gin"),cells=[...board.querySelectorAll(".gc")],lab=board.querySelector("#glab"),bx=lab.parentNode;
+ function choose(k,f){if(at>=0)cells[at].classList.remove("cur");at=k;bx.className="sq gsel "+(k>=0?wsz(items[k].c):"");lab.textContent=k>=0?items[k].c:"";if(k<0)return;cells[k].classList.add("cur");inp.placeholder="type the meaning";inp.value="";if(f)inp.focus({preventScroll:true})}
+ const nextOpen=k=>{for(let d=1;d<=N;d++){const j=(k+d)%N;if(!found.has(j))return j}return -1};
+ function fill(k){found.add(k);cells[k].classList.remove("cur");cells[k].classList.add("got");cells[k].querySelector("small").textContent=show(items[k]);board.querySelector("#gsc").textContent=`${found.size}/${N}`;sayIt(items[k]);if(found.size===N){end();return}choose(nextOpen(k),true)}
+ function end(){if(over)return;over=true;inp.disabled=true;inp.value="";choose(-1);items.forEach((x,k)=>{if(!found.has(k)){cells[k].classList.add("gm");cells[k].querySelector("small").textContent=show(x)}});const sc=found.size;
+  board.querySelector("#gres").innerHTML=`<div style="margin:6px 0 14px"><div class="score">${sc}/${N}</div><p style="font-size:18px;margin:6px 0 0">${sc===N?(wrong?`All of them. ${wrong} wrong ${wrong===1?"try":"tries"} on the way.`:"All of them, no mistakes."):"The red ones are the ones you didn't get."}</p><div class="row"><button class="main" id="gag">New grid</button></div></div>`;board.querySelector("#gag").onclick=again}
+ inp.addEventListener("input",()=>{if(at<0||over)return;if(exact(inp.value,acc(items[at])))fill(at)});
+ inp.addEventListener("keydown",e=>{if(e.key!=="Enter")return;e.preventDefault();if(at<0||over||!inp.value.trim())return;if(check(inp.value,acc(items[at])).ok){fill(at);return}
+  wrong++;const c=cells[at];inp.classList.add("shake");c.classList.add("shake");setTimeout(()=>{inp.classList.remove("shake");c.classList.remove("shake")},400)});
+ board.querySelector(".ggrid").onclick=e=>{const b=e.target.closest(".gc");if(!b)return;const k=+b.dataset.k;if(over||found.has(k)){sayIt(items[k],true);return}choose(k,true)};
+ board.querySelectorAll(".sz").forEach(b=>b.onclick=()=>{store.set("hsk-app-gsize",b.dataset.s==="all"?"all":+b.dataset.s);again()});
+ board.querySelector("#gnew").onclick=again;board.querySelector("#gup").onclick=end;choose(0,false)}
+function gridGame(){const all=pool(),size=store.get("hsk-app-gsize",20);const items=size==="all"?shuf(all):deck("gr"+sig(),all,size);
+ tapGrid(items,"Character grid",accW,w=>w.m,(w,slow)=>play(w.c,null,slow?"slow":"normal"),gridGame)}
+function piecesGame(){const ks=ppool();if(!ks.length){board.innerHTML="<p>No pieces in these sets.</p>";return}
+ const size=store.get("hsk-app-gsize",20),items=(size==="all"?shuf(ks):deck("pg"+sig(),ks,size,k=>k)).map(k=>({c:k}));
+ tapGrid(items,"Pieces grid",x=>accP(x.c),x=>PC[x.c].n,()=>{},piecesGame)}
+
+/* type the meaning: one at a time */
+function typeGame(go){const all=pool();const N=Math.min(15,all.length),qs=deck("ty"+sig(),all,N);let i=0,score=0;const miss=[];
+ function ask(){const w=qs[i];board._tok={};let doneQ=false;
+  board.innerHTML=`<div class="top"><b>Word ${i+1} of ${N}</b><span class="meta">Score: ${score}</span></div>
+  <div class="q"><div class="sq big ${wsz(w.c)}"><span class="zh">${esc(w.c)}</span></div><button id="hear"><span class="ic"></span>Hear it</button></div>
+  <div class="one"><label for="one">What does it mean?</label><input id="one" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type the meaning, then press Enter">
+  <div class="row"><button class="main" id="go">Check</button><button id="skip">I don't know</button></div><div class="fb" id="fb"></div></div>`;
+  const inp=board.querySelector("#one"),fb=board.querySelector("#fb"),hear=board.querySelector("#hear");hear.onclick=()=>play(w.c,hear,"slow");
+  const next=()=>{i++;i<N?ask():finish(passMsg(score,N),score,N,miss,()=>typeGame(true))};
+  const grade=skip=>{if(doneQ){next();return}const r=skip?{ok:false}:check(inp.value,accW(w));if(r.empty){inp.classList.add("shake");setTimeout(()=>inp.classList.remove("shake"),400);return}
+   doneQ=true;inp.readOnly=true;if(r.ok)score++;else miss.push(`<li>${wline(w)}${skip?"":` You typed "${esc(inp.value.trim())}".`}</li>`);
+   inp.classList.add(r.ok?"right":"wrong");play(w.c,null,"normal");
+   fb.innerHTML=(r.ok?`<b class="ok">Right.</b> `:`<b class="no">Answer:</b> `)+wline(w)+(r.spell?` <span class="meta">(spelling: ${esc(r.spell)})</span>`:"")+`<div class="why">${[...new Set(w.c)].map(c=>{const ci=CH[c];return ci?`<div><b class="zh">${esc(c)}</b> = ${ci.ps.length?ci.g.map((g,j)=>`<span class="zh">${esc(g)}</span> ${esc(pieceName(ci.ps[j]))}`).join(" + "):"one picture"}. ${zh(ci.story)}</div>`:""}).join("")}</div>`;
+   board.querySelector("#go").textContent=i<N-1?"Next":"See my score";board.querySelector("#skip").remove();board.querySelector("#go").focus({preventScroll:true});if(r.ok)later(1400,next)};
+  board.querySelector("#go").onclick=()=>grade(false);board.querySelector("#skip").onclick=()=>grade(true);
+  inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();grade(false)}});
+  if(go||i>0)inp.focus({preventScroll:true})}
+ ask()}
+
+/* sentence builder: put the words in order */
+const PUN=/^[，。！？、：；]$/;
+function buildGame(){const all=pool().filter(w=>w.toks.filter(t=>!PUN.test(t)).length>=3);if(!all.length){board.innerHTML="<p>These sets have no sentences of 3 words or more yet. Tick more sets.</p>";return}
+ const N=Math.min(8,all.length),qs=deck("sb"+sig(),all,N);let i=0,score=0;const miss=[];
+ function ask(){const w=qs[i];board._tok={};const ans=w.toks.filter(t=>!PUN.test(t));let order=shuf(ans.map((t,k)=>k));let tries=0;
+  while(order.every((v,k)=>ans[v]===ans[k])&&tries++<20)order=shuf(order);
+  let picked=[],doneQ=false;
+  board.innerHTML=`<div class="top"><b>Sentence ${i+1} of ${N}</b><span class="meta">Score: ${score}</span></div>
+  <p class="meta" style="margin:0">Make this sentence in Chinese:</p><div class="sb-en">${esc(w.exen)}</div>
+  <div class="slot" id="slot" aria-label="Your sentence"></div><div class="tiles" id="tiles">${order.map(k=>`<button class="tile zh" data-k="${k}">${esc(ans[k])}</button>`).join("")}</div>
+  <div class="row"><button class="main" id="chk" disabled>Check</button><button id="clr">Start again</button></div><div class="fb" id="fb"></div><div class="row" id="nx"></div>`;
+  const slot=board.querySelector("#slot"),tiles=board.querySelector("#tiles"),chk=board.querySelector("#chk");
+  const draw=()=>{slot.innerHTML=picked.map((k,j)=>`<button class="tile zh" data-j="${j}">${esc(ans[k])}</button>`).join("");tiles.querySelectorAll(".tile").forEach(b=>b.classList.toggle("used",picked.includes(+b.dataset.k)));chk.disabled=picked.length!==ans.length};
+  tiles.onclick=e=>{const b=e.target.closest(".tile");if(!b||doneQ||b.classList.contains("used"))return;picked.push(+b.dataset.k);draw()};
+  slot.onclick=e=>{const b=e.target.closest(".tile");if(!b||doneQ)return;picked.splice(+b.dataset.j,1);draw()};
+  board.querySelector("#clr").onclick=()=>{if(doneQ)return;picked=[];draw()};
+  chk.onclick=()=>{if(doneQ)return;doneQ=true;const ok=picked.map(k=>ans[k]).join("")===ans.join("");slot.classList.add(ok?"good":"bad");
+   const fb=board.querySelector("#fb");play(w.ex,null,"normal");
+   if(ok){score++;fb.innerHTML=`<b class="ok">Right.</b> <span class="zh">${esc(w.ex)}</span> <span class="p">${pys(w.exp)}</span>`}
+   else{miss.push(`<li><span class="zh">${esc(w.ex)}</span> ${esc(w.exen)}</li>`);fb.innerHTML=`<b class="no">Not quite.</b> The right order: <span class="zh" style="font-size:22px">${esc(w.ex)}</span><br><span>${pys(w.exp)}</span>`}
+   board.querySelector("#nx").innerHTML=`<button class="main" id="nb">${i<N-1?"Next":"See my score"}</button>`;const nb=board.querySelector("#nb");nb.focus({preventScroll:true});
+   nb.onclick=()=>{i++;i<N?ask():finish(passMsg(score,N),score,N,miss,buildGame)}}}
+ ask()}
+
+showView(view);renderLearn();
+}
+</script>
+</body>
+</html>

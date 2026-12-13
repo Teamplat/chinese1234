@@ -1,0 +1,561 @@
+[
+{
+"p": "亻",
+"alts": [],
+"n": "person",
+"acc": [
+"person",
+"people",
+"man",
+"human"
+],
+"story": "人 person, made thin. Where you see it: left side."
+},
+{
+"p": "女",
+"alts": [],
+"n": "woman",
+"acc": [
+"woman",
+"female",
+"women",
+"girl",
+"lady"
+],
+"story": "An old drawing of a kneeling woman. Where you see it: left side, sometimes bottom."
+},
+{
+"p": "子",
+"alts": [],
+"n": "child",
+"acc": [
+"child",
+"son",
+"kid",
+"baby",
+"children"
+],
+"story": "A baby with a big head and arms out. Where you see it: right, bottom or left."
+},
+{
+"p": "口",
+"alts": [],
+"n": "mouth",
+"acc": [
+"mouth"
+],
+"story": "An open mouth, drawn as a box. Where you see it: left side, or anywhere."
+},
+{
+"p": "讠",
+"alts": [],
+"n": "speech",
+"acc": [
+"speech",
+"speak",
+"words",
+"word",
+"talk",
+"say",
+"language"
+],
+"story": "言 speech, short form. Where you see it: left side."
+},
+{
+"p": "氵",
+"alts": [],
+"n": "water",
+"acc": [
+"water"
+],
+"story": "水 water: three drops. Where you see it: left side."
+},
+{
+"p": "日",
+"alts": [],
+"n": "sun, day",
+"acc": [
+"sun",
+"day"
+],
+"story": "The sun, drawn square. Where you see it: left side or top."
+},
+{
+"p": "月",
+"alts": [],
+"n": "moon; body",
+"acc": [
+"moon",
+"body",
+"month",
+"flesh",
+"meat"
+],
+"story": "A crescent moon. Where you see it: right, left or bottom."
+},
+{
+"p": "木",
+"alts": [],
+"n": "tree, wood",
+"acc": [
+"tree",
+"wood",
+"trees"
+],
+"story": "A tree: trunk, branches, roots. Where you see it: left side, or bottom."
+},
+{
+"p": "辶",
+"alts": [],
+"n": "walking",
+"acc": [
+"walking",
+"walk",
+"move",
+"movement",
+"go",
+"road"
+],
+"story": "A road and a foot moving along it. Where you see it: wraps the bottom-left."
+},
+{
+"p": "宀",
+"alts": [],
+"n": "roof",
+"acc": [
+"roof",
+"house"
+],
+"story": "A house roof. Where you see it: top."
+},
+{
+"p": "门",
+"alts": [],
+"n": "door",
+"acc": [
+"door",
+"gate"
+],
+"story": "A two-leaf door. Where you see it: wraps the top and sides."
+},
+{
+"p": "心",
+"alts": [
+"忄"
+],
+"n": "heart",
+"acc": [
+"heart",
+"mind",
+"feeling",
+"feelings"
+],
+"story": "A heart. 忄 is its thin form on the left side."
+},
+{
+"p": "扌",
+"alts": [
+"手"
+],
+"n": "hand",
+"acc": [
+"hand",
+"hands"
+],
+"story": "手 hand; 扌 is its thin left form. Where you see it: left (扌), or bottom (手)."
+},
+{
+"p": "艹",
+"alts": [],
+"n": "grass",
+"acc": [
+"grass",
+"plant",
+"plants"
+],
+"story": "Two small plants. Where you see it: top."
+},
+{
+"p": "土",
+"alts": [],
+"n": "earth",
+"acc": [
+"earth",
+"ground",
+"soil",
+"dirt"
+],
+"story": "A mound of earth on the ground. Where you see it: left side or bottom."
+},
+{
+"p": "灬",
+"alts": [],
+"n": "fire",
+"acc": [
+"fire",
+"flame",
+"flames",
+"heat"
+],
+"story": "4 dots: flames under a pot. Where you see it: bottom."
+},
+{
+"p": "饣",
+"alts": [],
+"n": "food",
+"acc": [
+"food",
+"eat",
+"eating"
+],
+"story": "食 food, short form. Where you see it: left side."
+},
+{
+"p": "纟",
+"alts": [],
+"n": "silk",
+"acc": [
+"silk",
+"thread"
+],
+"story": "A twisted silk thread. Where you see it: left side."
+},
+{
+"p": "足",
+"alts": [],
+"n": "foot",
+"acc": [
+"foot",
+"feet",
+"leg"
+],
+"story": "A leg and foot; on the left it narrows. Where you see it: left side."
+},
+{
+"p": "彳",
+"alts": [],
+"n": "step",
+"acc": [
+"step",
+"steps",
+"walk"
+],
+"story": "One side of a crossroads. Where you see it: left side."
+},
+{
+"p": "目",
+"alts": [],
+"n": "eye",
+"acc": [
+"eye",
+"eyes"
+],
+"story": "An eye turned on its side. Where you see it: left side, or top or bottom."
+},
+{
+"p": "疒",
+"alts": [],
+"n": "illness",
+"acc": [
+"illness",
+"sick",
+"sickness",
+"disease",
+"ill"
+],
+"story": "A sick bed. Where you see it: wraps the top-left."
+},
+{
+"p": "钅",
+"alts": [],
+"n": "metal",
+"acc": [
+"metal",
+"gold",
+"money"
+],
+"story": "金 gold, short form. Where you see it: left side."
+},
+{
+"p": "雨",
+"alts": [],
+"n": "rain",
+"acc": [
+"rain"
+],
+"story": "Rain falling from a cloud. Where you see it: top."
+},
+{
+"p": "刂",
+"alts": [],
+"n": "knife",
+"acc": [
+"knife"
+],
+"story": "刀 knife, thin right form. Where you see it: right side."
+},
+{
+"p": "力",
+"alts": [],
+"n": "strength",
+"acc": [
+"strength",
+"power",
+"strong",
+"force"
+],
+"story": "An arm or a plough. Where you see it: right side or bottom."
+},
+{
+"p": "田",
+"alts": [],
+"n": "field",
+"acc": [
+"field",
+"fields",
+"farm"
+],
+"story": "A field with paths. Where you see it: top or left."
+},
+{
+"p": "王",
+"alts": [],
+"n": "jade",
+"acc": [
+"jade",
+"king"
+],
+"story": "玉 jade; on the left it looks like 王 king. Where you see it: left side."
+},
+{
+"p": "广",
+"alts": [],
+"n": "shelter",
+"acc": [
+"shelter",
+"building",
+"roof"
+],
+"story": "A roof on one wall. Where you see it: wraps the top-left."
+},
+{
+"p": "人",
+"alts": [],
+"n": "person",
+"acc": [
+"person",
+"people",
+"human",
+"man"
+],
+"story": "A person seen from the side, two legs. On top it spreads out like a roof."
+},
+{
+"p": "大",
+"alts": [],
+"n": "big",
+"acc": [
+"big",
+"large"
+],
+"story": "A person with arms stretched wide. Where you see it: top, or alone."
+},
+{
+"p": "夕",
+"alts": [],
+"n": "evening",
+"acc": [
+"evening",
+"night",
+"dusk"
+],
+"story": "A half moon at dusk. Where you see it: top or left."
+},
+{
+"p": "囗",
+"alts": [],
+"n": "enclosure",
+"acc": [
+"enclosure",
+"wall",
+"border",
+"box",
+"surround"
+],
+"story": "A wall all around. Where you see it: wraps all sides."
+},
+{
+"p": "⺮",
+"alts": [],
+"n": "bamboo",
+"acc": [
+"bamboo"
+],
+"story": "竹 bamboo, short form on top. Where you see it: top."
+},
+{
+"p": "阝",
+"alts": [],
+"n": "town; hill",
+"acc": [
+"town",
+"hill",
+"city",
+"ear"
+],
+"story": "邑 town (right) or 阜 hill (left). Where you see it: right side (town) or left side (hill)."
+},
+{
+"p": "冫",
+"alts": [],
+"n": "ice",
+"acc": [
+"ice",
+"cold"
+],
+"story": "Two drops of ice. Where you see it: left side."
+},
+{
+"p": "欠",
+"alts": [],
+"n": "open mouth",
+"acc": [
+"open mouth",
+"yawn",
+"breath",
+"mouth"
+],
+"story": "A person yawning. Where you see it: right side."
+},
+{
+"p": "见",
+"alts": [],
+"n": "see",
+"acc": [
+"see",
+"look",
+"meet"
+],
+"story": "An eye on legs. Where you see it: right side."
+},
+{
+"p": "走",
+"alts": [],
+"n": "go, walk",
+"acc": [
+"go",
+"walk",
+"walking"
+],
+"story": "A person walking above a foot. Where you see it: wraps the bottom-left."
+},
+{
+"p": "马",
+"alts": [],
+"n": "horse",
+"acc": [
+"horse",
+"ma"
+],
+"story": "A horse with its mane and legs. As a part it gives the sound ma."
+},
+{
+"p": "也",
+"alts": [],
+"n": "also",
+"acc": [
+"also",
+"ta",
+"ye"
+],
+"story": "An old drawing, now the word for also. As a part it gives the sound ta."
+},
+{
+"p": "青",
+"alts": [],
+"n": "green, blue",
+"acc": [
+"green",
+"blue",
+"qing"
+],
+"story": "A plant growing over a well: fresh green-blue. As a part it gives the sound qing or jing."
+},
+{
+"p": "巴",
+"alts": [],
+"n": "ba (a tail)",
+"acc": [
+"ba",
+"tail"
+],
+"story": "A snake with its tail curled. As a part it gives the sound ba."
+},
+{
+"p": "占",
+"alts": [],
+"n": "take a spot",
+"acc": [
+"take a spot",
+"occupy",
+"zhan",
+"dian"
+],
+"story": "A crack 卜 on a mouth 口: to read the signs, to take a spot. As a part it gives the sound dian or zhan."
+},
+{
+"p": "乍",
+"alts": [],
+"n": "suddenly",
+"acc": [
+"suddenly",
+"zuo",
+"zha"
+],
+"story": "A quick, sudden stroke. As a part it gives the sound zuo or zha."
+},
+{
+"p": "方",
+"alts": [],
+"n": "square",
+"acc": [
+"square",
+"fang"
+],
+"story": "A square, a direction. As a part it gives the sound fang or pang."
+},
+{
+"p": "元",
+"alts": [],
+"n": "first; yuan",
+"acc": [
+"first",
+"yuan",
+"money"
+],
+"story": "Two lines over legs 儿: the head, the first. As a part it gives the sound yuan or wan."
+},
+{
+"p": "交",
+"alts": [],
+"n": "cross, hand over",
+"acc": [
+"cross",
+"exchange",
+"hand over",
+"jiao"
+],
+"story": "A person with crossed legs: cross, hand over. As a part it gives the sound jiao or xiao."
+},
+{
+"p": "包",
+"alts": [],
+"n": "wrap, bag",
+"acc": [
+"wrap",
+"bag",
+"bao"
+],
+"story": "Arms wrapped around a baby: wrap, bag. As a part it gives the sound bao or pao."
+}
+]

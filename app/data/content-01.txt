@@ -1,0 +1,367 @@
+# Content for the study app, sets 1 to 12.
+# Lines:
+#   SET n
+#   r <grammar or tip line>            (shown in the "Rules" box)
+#   w word | extra answers, comma separated | sentence, words split by spaces | English
+#   c char | pieces split by spaces, or - for one picture | memory story
+#   p piece | name | answers, comma separated | story
+# Pieces must be defined (here or in the base parts) before a c line uses them.
+
+SET 1
+r Tone marks sit on the vowel: ā high and flat, á rises, ǎ dips low, à falls hard. No mark means a light tone, short and soft.
+r Two 3rd tones in a row: the first one becomes a 2nd tone. 你好 is written nǐ hǎo but said ní hǎo.
+r 不 changes before a 4th tone. It's normally bù, but in 不客气 you say bú kèqi.
+p 尔 | you (old word) | you, old you | In old Chinese 尔 meant you. Add a person 亻 and you get today's 你.
+p 戈 | spear | spear, weapon | A long pole weapon with a blade. The long slanted stroke is the pole.
+p 身 | body | body | A person with a big belly, seen from the side. Think body.
+p 寸 | hand; inch | hand, inch, thumb | A hand with a dot where you feel your pulse, one inch from the wrist. Think hand.
+p 一 | one; a line | one, line, 1, sky, ground | One stroke means one. As a piece it's often a line: the sky or the ground.
+p 夂 | walking feet | feet, foot, walking feet, walking | A foot stepping down. Think feet arriving.
+p 冂 | frame | frame, border, box | A box with no bottom, like a door frame.
+p 儿 | legs | legs, leg, son, child | Two legs walking. On its own 儿 means son, but as a piece think legs.
+w 你 | you | 谢谢 你 ！ | Thank you!
+c 你 | 亻 尔 | A person 亻 you're talking to, "you" 尔: you.
+w 我 | i, me, my | 我 很 好 。 | I'm fine.
+c 我 | 手 戈 | A hand 手 holding a spear 戈, ready to defend me.
+w 他 | he, him | 谢谢 他 ！ | Thank him!
+c 他 | 亻 也 | A person 亻 who is also 也 here: he. 也 helps with the sound tā.
+w 她 | she, her | 她 很 好 。 | She's fine.
+c 她 | 女 也 | A woman 女 who is also 也 here: she. Same sound as 他, tā.
+w 好 | good, well, ok, fine | 好 ， 再见 ！ | OK, bye!
+c 好 | 女 子 | A woman 女 holding her child 子. That's good.
+w 你好 | hello, hi | 你好 ！ 你好 ！ | Hello! Hello!
+w 您 | you, polite you | 您 好 ！ | Hello! (to a teacher or an older person)
+c 您 | 亻 尔 心 | You 你 with a heart 心 under it: the respectful you.
+w 谢谢 | thanks, thank you | 谢谢 您 ！ | Thank you! (polite)
+c 谢 | 讠 身 寸 | Speech 讠 with your whole body 身 and hands 寸: you bow and say thanks.
+w 不客气 | you're welcome, no problem | 谢谢 你 ！ 不客气 ！ | Thank you! You're welcome!
+c 不 | - | A bird flying up that can't get past the sky 一. It can't: not.
+c 客 | 宀 夂 口 | Feet 夂 walking in under your roof 宀, a mouth 口 saying hi: a guest.
+c 气 | - | Lines of steam or breath floating up into the air.
+w 再见 | goodbye, bye, see you | 谢谢 ， 再见 ！ | Thanks, bye!
+c 再 | 一 冂 土 | Building one more layer 一 on top of the frame 冂 on the earth 土: again.
+c 见 | 冂 儿 | An eye on legs 儿, walking around and seeing things. The top 冂 was once an eye 目.
+
+SET 2
+r Big numbers are easy. 十一 = 11, "ten one". 二十 = 20, "two ten". 二十一 = 21.
+r 四 sì falls hard. 十 shí rises. This is the classic mix-up, so listen for the tone.
+r 七 qī is "chee", 十 shí is "shrr" with no ee sound. Listen for the ee.
+r 一 changes tone in some words, but never when you count. Today it's always yī.
+p 十 | ten | ten, 10, cross, plus | A cross means ten.
+w 一 | 1 | 十一 | eleven (ten + one)
+c 一 | - | One line = one.
+w 二 | 2 | 二十 | twenty (two tens)
+c 二 | - | Two lines = two. The top line is shorter.
+w 三 | 3 | 三十三 | thirty-three
+c 三 | - | Three lines = three. The middle one is the shortest.
+w 四 | 4 | 四十四 | forty-four
+c 四 | 囗 儿 | A box 囗 with legs 儿 inside. A box has four corners: four.
+w 五 | 5 | 五十五 | fifty-five
+c 五 | - | A line on top, a line at the bottom, and a zigzag in between. Think of a 5 squashed between two lines.
+w 六 | 6 | 六十六 | sixty-six
+c 六 | - | A dot and a line on top like a hat, two legs below: a little person in a hat. Six.
+w 七 | 7 | 十七 | seventeen (ten + seven)
+c 七 | - | Looks like an upside-down 7 with a line through it.
+w 八 | 8 | 八十八 | eighty-eight. 8 is a lucky number in China.
+c 八 | - | Two strokes splitting apart, like the top of an 8 opening up.
+w 九 | 9 | 九十九 | ninety-nine
+c 九 | - | Looks a bit like a 9 with a hooked tail.
+w 十 | 10 | 十 ， 二十 ， 三十 | 10, 20, 30
+c 十 | - | A cross = ten. Turn the Roman number X a little and you get 十.
+
+SET 3
+r 们 is a light tone. Short and soft: wǒmen, nǐmen, tāmen.
+r 他们, 她们 and 它们 sound exactly the same: tāmen. Only reading tells them apart.
+r 谁 is said shéi in everyday speech. You may also hear shuí. Both are right.
+p 匕 | spoon; curled snake | spoon, snake, curled snake | Looks like a spoon, or a snake curled up. In 它 think snake: an animal, not a person.
+p 豕 | pig | pig, pigs | A pig with legs and a tail. Long ago families kept the pig in the house.
+p 隹 | bird | bird, birds | A little bird with its feathers drawn as lines.
+w 们 | plural, plural ending, s | 你们 好 ！ | Hello, everyone! (to a group)
+c 们 | 亻 门 | People 亻 coming through a door 门. Lots of them, so it's plural.
+w 我们 | we, us | 我们 很 好 。 | We're fine.
+w 你们 | you all, you guys, you plural | 谢谢 你们 ！ | Thank you all!
+w 他们 | they, them | 谢谢 他们 ！ | Thank them!
+w 她们 | they, them | 她们 很 好 。 | They're fine. (a group of women)
+w 它 | it | 它 很 大 。 | It's big.
+c 它 | 宀 匕 | A snake 匕 curled up under the roof 宀. Not a person: it.
+w 它们 | they, them | 它们 很 好 。 | They're good. (things or animals)
+w 大家 | everyone, everybody, all | 大家 好 ！ | Hello, everyone!
+c 大 | 一 人 | A person 人 stretching their arms 一 wide: big.
+c 家 | 宀 豕 | A pig 豕 under a roof 宀. Long ago the pig lived in the house: home, family.
+w 人 | person, people, human | 我们 三 个 人 。 | There are three of us.
+c 人 | - | A person walking: two legs.
+w 谁 | who, whom | 你 是 谁 ？ | Who are you?
+c 谁 | 讠 隹 | Speech 讠 at the door, chirping like a bird 隹: who's there?
+
+SET 4
+r Yes/no question: add 吗 at the end. 你好。 You're well. → 你好吗？ Are you well?
+r 不 goes right before the verb: 我不是他。 I'm not him. Before a 4th tone it becomes bú: 不是 bú shì.
+r 也 and 都 go before the verb, never at the start: 我也很好。 I'm fine too. 我们都很好。 We're all fine.
+r 呢 = "and you?": 我很好，你呢？ I'm fine, and you?
+r 吗, 呢 and 吧 are light tones: short and soft, at the end of the sentence.
+p 疋 | straight | straight, correct, true | A leg standing up straight. Think straight and true.
+p 尼 | nun | nun, ni | A nun sitting quietly. It also gives the sound ni, close to ne in 呢.
+p 厶 | small, private | small, private, little | A small shape curled in on itself. Think small, private.
+p 艮 | stubborn | stubborn, tough | Someone glaring and refusing to move: stubborn.
+p 者 | people, one who | people, person, one who | An old man over the sun: people, the ones who do things.
+p 又 | hand; again | hand, again, right hand | A right hand reaching out. As a word it means again.
+w 是 | be, is, am, are, yes | 他 是 谁 ？ | Who is he?
+c 是 | 日 疋 | Under the sun 日 everything is straight 疋 and true: it is so.
+w 不 | not, no, dont | 不 是 我 ！ | It wasn't me!
+w 吗 | question, question word, yes no question | 你 好 吗 ？ | How are you? (literally: you well?)
+c 吗 | 口 马 | A mouth 口 saying "ma?". The horse 马 gives the sound ma.
+w 呢 | and you, what about, how about | 我 很 好 ， 你 呢 ？ | I'm fine, and you?
+c 呢 | 口 尼 | A mouth 口 turning to the nun 尼: and you?
+w 什么 | what | 它 是 什么 ？ | What is it?
+c 什 | 亻 十 | A person 亻 with ten 十 questions: what?
+c 么 | 厶 | A little twisted shape 厶 with a stroke on top. It's just the end of 什么.
+w 很 | very, quite | 我 很 好 。 | I'm (very) well.
+c 很 | 彳 艮 | A stubborn 艮 person stepping 彳 very hard: very.
+w 也 | also, too, as well | 我 也 很 好 。 | I'm fine too.
+c 也 | - | One picture. It gives the "ta" sound in 他 and 她. On its own it means also.
+w 都 | all, both | 我们 都 很 好 。 | We're all fine.
+c 都 | 者 阝 | All the people 者 in town 阝: all.
+w 对 | right, correct, yes, true | 对 ， 是 我 ！ | Right, it's me!
+c 对 | 又 寸 | Two hands 又 寸 shaking: right, agreed.
+w 吧 | lets, ok, right, suggestion | 是 他 吧 ？ | It's him, right?
+c 吧 | 口 巴 | A mouth 口 saying "ba": it makes a sentence softer, like "right?" or "let's".
+
+SET 5
+r Ask a name: 你叫什么名字？ What's your name? Answer: 我叫…
+r 叫 means "to be called". 我叫大卫 = My name is David.
+r 对不起 is a real "sorry". The answer is 没关系 (it's OK) or 没事 (no problem).
+p 己 | self | self, oneself | A rope curled up on itself: self.
+p 殳 | hand with a stick | stick, hand with stick, weapon | A hand holding a stick or a pole.
+p 丷 | two drops | drops, two drops, horns | Two little strokes, like drops or horns.
+p 天 | sky | sky, day, heaven | A line of sky 一 above a big 大 person.
+p 糸 | silk thread | silk, thread | A twist of silk thread. The full form of 纟.
+p 丩 | tangle | tangle, twist, vine | A twisty vine.
+p 只 | only | only, just | A mouth 口 on two legs 八: only one.
+p 八 | eight | eight, 8 | Two strokes splitting apart.
+w 对不起 | sorry, im sorry | 对不起 ！ 没关系 。 | Sorry! That's OK.
+c 起 | 走 己 | You go 走 by yourself 己: get up, rise. 对不起 is "I can't face you": sorry.
+w 没关系 | its ok, never mind, no problem, thats ok | 没关系 ， 我 很 好 。 | It's OK, I'm fine.
+c 没 | 氵 殳 | Water 氵 closing over a stick 殳 that sank: gone, not there.
+c 关 | 丷 天 | Two bars 丷 locking the gate under the sky 天: shut. 关系 is a link between things.
+c 系 | 糸 | A stroke tying silk thread 糸 together: a link, a connection.
+w 没事 | its nothing, no problem, im fine, its ok | 我 没事 ， 谢谢 ！ | I'm fine, thanks!
+c 事 | - | A hand holding a brush on a stick: a job, a matter, a thing to do.
+w 请 | please, invite | 您 请 ！ | After you! (polite)
+c 请 | 讠 青 | Speech 讠 that's fresh and green 青: polite words. Please. 青 gives the sound qing.
+w 请问 | excuse me, may i ask | 请问 ， 你 是 谁 ？ | Excuse me, who are you?
+c 问 | 门 口 | A mouth 口 at the door 门, asking "anyone home?"
+w 叫 | be called, call, called | 她 叫 什么 ？ | What's she called?
+c 叫 | 口 丩 | A mouth 口 letting out a twisty 丩 shout: call out.
+w 名字 | name | 他 叫 什么 名字 ？ | What's his name?
+c 名 | 夕 口 | In the evening 夕 it's dark, so you use your mouth 口 to call out your name.
+c 字 | 宀 子 | A child 子 under a roof 宀, at home, learning to write characters.
+w 认识 | know, meet, know someone, recognise | 认识 你 很 高兴 ！ | Nice to meet you!
+c 认 | 讠 人 | Speech 讠 with a person 人. You talk to someone because you recognise them.
+c 识 | 讠 只 | Speech 讠 and only 只 one look: you know who it is.
+w 高兴 | happy, glad | 我 很 高兴 。 | I'm happy.
+c 高 | - | A tall tower with a roof, a window and a gate: tall, high.
+c 兴 | 丷 一 八 | Hands lifting 丷 something 一 together, legs 八 jumping below: happy, excited.
+w 朋友 | friend, friends | 他 是 我 朋友 。 | He's my friend.
+c 朋 | 月 月 | Two bodies 月 side by side. Two people who stick together are friends.
+c 友 | 又 | Two hands joined: the top-left stroke is one hand, 又 is the other. Friend.
+
+SET 6
+r Counting things needs a counting word: number + 个 + noun. 三个人 = three people. Never 三人 in normal speech.
+r 两 is "two" before a counting word: 两个人. 二 is for counting and big numbers: 二十.
+r 几 asks about small numbers (under 10): 你几岁？ (to a child). 多少 asks about any number: 多少人？
+p 令 | order | order, command | A person kneeling under a roof, taking an order.
+p 白 | white | white | A sun 日 with one ray on top: white, bright.
+p 丿 | slanted stroke | stroke, slanted stroke, slash | One slanted stroke.
+p 小 | small | small, little | A line with a dot on each side: small.
+p 丨 | line | line, stick, stroke | One straight line down: a stick.
+p 山 | mountain | mountain, hill | Three peaks: a mountain.
+p 弟 | younger brother | younger brother, brother | A rope wound around a stick in order: the younger brother comes after.
+p 丂 | hook | hook | A line with a hook under it.
+w 零 | zero, 0, nought | 一百 零 一 | 101 (one hundred, zero, one)
+c 零 | 雨 令 | Rain 雨 falls by order 令, drop by drop until nothing is left: zero.
+w 两 | two, 2 | 我们 两 个 人 。 | There are two of us.
+c 两 | - | A yoke with two people 人 人 under it: two (of something).
+w 百 | hundred, 100 | 一百 个 人 | a hundred people
+c 百 | 一 白 | One 一 + white 白: a hundred white hairs, a long life.
+w 千 | thousand, 1000 | 两千 零 二十七 | 2,027
+c 千 | 丿 十 | One stroke 丿 on top of ten 十: a thousand.
+w 几 | how many, how much | 你 几 岁 ？ | How old are you? (to a child)
+c 几 | - | A small table on two legs: how many (small numbers).
+w 多少 | how many, how much | 你们 多少 人 ？ | How many of you are there?
+c 多 | 夕 夕 | One evening 夕 on top of another evening 夕. The evenings pile up: many.
+c 少 | 小 丿 | Small 小 with a bit cut off 丿: few, less.
+w 个 | measure word, counting word | 我们 是 三 个 朋友 。 | We are three friends.
+c 个 | 人 丨 | A person 人 with a stick 丨: one single thing. The general counting word.
+w 岁 | years old, age | 我 二十 岁 。 | I'm 20.
+c 岁 | 山 夕 | Mountains 山 and evenings 夕 pass by: years of age.
+w 第 | ordinal, number, th | 我 是 第一 ！ | I'm first!
+c 第 | ⺮ 弟 | Bamboo strips ⺮ in order, like brothers 弟 by age: first, second, third.
+w 号 | number, date, day | 十四 号 ！ | The 14th!
+c 号 | 口 丂 | A mouth 口 calling out a number over a hook 丂: number, date.
+
+SET 7
+r 的 makes "my, your, his": 我的 = my, 你的 = your, 他的 = his.
+r Close family and friends can drop 的: 我妈妈 = my mum, 我朋友 = my friend.
+r Family words repeat the character: 爸爸, 妈妈, 哥哥. The second one is a light tone.
+p 父 | father | father, dad | Two crossed sticks held in hand: the father who leads.
+p 可 | can | can, may, able | A mouth 口 under a hook 丁: "yes, you can".
+p 且 | stack | stack, pile, also | A stack of things piled up.
+p 未 | not yet | not yet, not | A tree 木 with one more branch: not yet grown.
+p 亥 | hai sound | hai, pig sign | An old sign for the pig year. It gives the sound hai.
+p 勺 | ladle | ladle, spoon, scoop | A ladle with something in it.
+w 爸爸 | dad, father, papa | 他 是 我 爸爸 。 | He's my dad.
+c 爸 | 父 巴 | Father 父 + ba 巴 = bà, dad.
+w 妈妈 | mum, mom, mother | 我 妈妈 很 好 。 | My mum is well.
+c 妈 | 女 马 | A woman 女 who works as hard as a horse 马: mum. 马 gives the sound ma.
+w 哥哥 | older brother, big brother, brother | 我 哥哥 二十 岁 。 | My older brother is 20.
+c 哥 | 可 可 | Can 可 on top of can 可: the big brother who can do everything.
+w 姐姐 | older sister, big sister, sister | 你 姐姐 叫 什么 名字 ？ | What's your older sister's name?
+c 姐 | 女 且 | A woman 女 stacked 且 above you in age: older sister.
+w 弟弟 | younger brother, little brother, brother | 她 是 我 弟弟 的 朋友 。 | She's my younger brother's friend.
+c 弟 | - | A rope wound around a stick, in order: the younger brother comes after.
+w 妹妹 | younger sister, little sister, sister | 你 妹妹 几 岁 ？ | How old is your younger sister?
+c 妹 | 女 未 | A woman 女 not yet 未 grown up: younger sister.
+w 儿子 | son | 他 是 我 的 儿子 。 | He's my son.
+c 儿 | - | Two legs: a little child walking.
+c 子 | - | A baby wrapped up, arms out: child.
+w 女儿 | daughter | 她 的 女儿 叫 什么 ？ | What's her daughter called?
+c 女 | - | A woman kneeling, seen from the side.
+w 孩子 | child, kid, children | 你们 的 孩子 几 岁 ？ | How old is your child?
+c 孩 | 子 亥 | A child 子 + 亥 for the sound hai: hái, child.
+w 的 | of, s, possessive, my | 他 是 谁 的 朋友 ？ | Whose friend is he?
+c 的 | 白 勺 | White 白 + ladle 勺. No story needed: 的 is the "of / 's" word.
+
+SET 8
+r Count family members with 口: 我家有三口人。 There are three people in my family.
+r 男 and 女 go before a noun: 男老师 = male teacher, 女朋友 = girlfriend.
+r Titles go after the name: 王先生 = Mr Wang, 李女士 = Ms Li.
+p 耂 | old | old, old man | The top of 老: an old man with long hair.
+p 帀 | all around | around, all around, circle | A cloth wrapped all around.
+w 家人 | family, family members | 他们 是 我 的 家人 。 | They're my family.
+w 口 | mouth, measure word | 三 口 人 | three people (in a family)
+c 口 | - | An open mouth. Also a box shape.
+w 男 | male, man | 他 是 男 老师 。 | He's a male teacher.
+c 男 | 田 力 | Strength 力 working in the field 田. In old China that was the man's job.
+w 女 | female, woman | 我们 老师 是 女 的 。 | Our teacher is a woman.
+w 男朋友 | boyfriend | 她 的 男朋友 叫 什么 ？ | What's her boyfriend called?
+w 女朋友 | girlfriend | 他 的 女朋友 是 老师 。 | His girlfriend is a teacher.
+w 先生 | mr, sir, husband | 先生 ， 您 好 ！ | Hello, sir!
+c 先 | 儿 | A foot stepping out ahead of the legs 儿: first, before.
+c 生 | 土 | A plant growing up out of the earth 土: life, to be born.
+w 女士 | ms, madam, lady | 女士 ， 您 请 ！ | After you, madam!
+c 士 | - | Like 土 with a longer top line: a scholar standing tall.
+w 小朋友 | kid, child, little friend | 小朋友 ， 你 几 岁 ？ | How old are you, kid?
+c 小 | - | A line with a dot on each side: small.
+w 老师 | teacher | 老师 好 ！ | Hello, teacher!
+c 老 | 耂 匕 | An old man 耂 leaning on a stick 匕: old.
+c 师 | 刂 帀 | A knife 刂 and skill all around 帀: a master, a teacher.
+
+SET 9
+r Dates go big to small: year, month, day. 2027年3月14日 = 14 March 2027.
+r Say years digit by digit: 二零二七年 = 2027.
+r Months are numbers: 一月 = January, 三月 = March. Spoken day: 号. Written day: 日.
+p 乍 | suddenly | suddenly, zuo, zha | A quick sudden stroke. It gives the sound zuo or zha.
+w 天 | day, sky, days | 一 天 ， 两 天 ， 三 天 | one day, two days, three days
+c 天 | 一 大 | The sky 一 above a big 大 person: sky, day.
+w 今天 | today | 今天 几 号 ？ | What's the date today?
+c 今 | 人 | A roof 人 over this one moment: now, today.
+w 明天 | tomorrow | 明天 见 ！ | See you tomorrow!
+c 明 | 日 月 | The sun 日 and the moon 月 together. Double the light, so it's bright. Tomorrow is the next bright day.
+w 昨天 | yesterday | 昨天 是 十四 号 。 | Yesterday was the 14th.
+c 昨 | 日 乍 | The day 日 that went by suddenly 乍. It's gone: yesterday.
+w 年 | year, years | 一 年 三百六十五 天 。 | A year has 365 days.
+c 年 | - | A person carrying grain on their back: one harvest a year.
+w 今年 | this year | 我 今年 二十 岁 。 | I'm 20 this year.
+w 明年 | next year | 明年 见 ！ | See you next year!
+w 去年 | last year | 去年 我 十九 岁 。 | Last year I was 19.
+c 去 | 土 厶 | Leaving the earth 土 behind, a small 厶 shape walking away: go, leave.
+w 月 | month, moon | 一 年 十二 个 月 。 | A year has twelve months.
+c 月 | - | A crescent moon.
+w 日 | day, date, day of the month | 今天 是 三月 十四 日 。 | Today is March 14.
+c 日 | - | The sun, a circle with a line in it.
+
+SET 10
+r Time words go before the verb, never at the end: 我明天去。 I'm going tomorrow.
+r Clock time: 三点 = 3 o'clock, 三点十分 = 3:10, 三点半 = 3:30.
+r 分 is a point on the clock (3:10). 分钟 is how long (10 minutes).
+p 生 | grow, be born | grow, born, life | A plant growing out of the earth.
+p 其 | basket; its | basket, its, his | A woven basket on a stand.
+p 刀 | knife | knife, blade | A knife with a curved blade.
+p 中 | middle | middle, center, centre | A line through the middle of a box.
+p 矦 | waiting | wait, waiting, hou | A person waiting with a bow. It gives the sound hou.
+p 才 | sprout | sprout, talent | A plant just pushing out of the ground.
+w 星期 | week | 一 个 星期 七 天 。 | A week has seven days.
+c 星 | 日 生 | Little suns 日 being born 生 in the sky: stars.
+c 期 | 其 月 | Its 其 moon 月: one moon is one period of time.
+w 星期日 | sunday | 今天 是 星期日 。 | Today is Sunday.
+w 星期天 | sunday | 星期天 见 ！ | See you on Sunday!
+w 点 | o'clock, oclock, a little, dot, order | 我们 三 点 见 ！ | See you at 3 o'clock!
+c 点 | 占 灬 | The fire 灬 at the bottom is four dots. Dot, a little, o'clock. 占 gives the sound dian.
+w 分 | minute, cent, point | 现在 三 点 十 分 。 | It's 3:10 now.
+c 分 | 八 刀 | Splitting 八 with a knife 刀: divide, a small part, a minute.
+w 分钟 | minute, minutes | 一 个 小时 六十 分钟 。 | An hour has 60 minutes.
+c 钟 | 钅 中 | Metal 钅 in the middle 中 of town: the clock, the bell.
+w 小时 | hour, hours | 一 天 二十四 个 小时 。 | A day has 24 hours.
+c 时 | 日 寸 | The sun 日 measured by hand 寸: time.
+w 半 | half | 现在 三 点 半 。 | It's half past three.
+c 半 | - | A cow split down the middle: half.
+w 时候 | time, when | 你 什么 时候 去 ？ | When are you going?
+c 候 | 亻 矦 | A person 亻 waiting 矦 for the right moment: time, when.
+w 现在 | now, right now | 现在 几 点 ？ | What time is it now?
+c 现 | 王 见 | You see 见 the jade 王 shining. Right now it appears.
+c 在 | 才 土 | A sprout 才 in the earth 土: it's there, at, in.
+
+SET 11
+r Parts of the day go before the verb too: 我晚上吃饭。 I eat in the evening.
+r Greetings: 早上好 / 你早 good morning, 晚上好 good evening.
+r 上 is up or first, 下 is down or next: 上午 morning, 下午 afternoon.
+p 免 | escape | escape, avoid | A rabbit slipping away.
+w 早上 | morning, early morning | 早上 好 ！ | Good morning!
+c 早 | 日 十 | The sun 日 rising over a cross 十 on the ground: early.
+c 上 | - | A short line above the base line: up, on, above.
+w 上午 | morning, am | 上午 十 点 见 ！ | See you at 10 a.m.!
+c 午 | - | A wooden pestle standing straight up: noon, when the sun is straight up.
+w 中午 | noon, midday | 我们 中午 见 ！ | See you at noon!
+c 中 | - | A line through the middle of a box: middle.
+w 下午 | afternoon, pm | 下午 三 点 半 ， 好 吗 ？ | 3:30 in the afternoon, OK?
+c 下 | - | A line hanging below the base line: down, below.
+w 晚上 | evening, night | 晚上 好 ！ | Good evening!
+c 晚 | 日 免 | The sun 日 escapes 免: it's late, evening.
+w 白天 | daytime, day | 白天 是 十二 个 小时 吗 ？ | Is the daytime twelve hours?
+c 白 | - | A sun with one ray on top: white, bright.
+w 早 | early, good morning, morning | 你 早 ！ | Morning!
+w 晚 | late, evening | 现在 很 晚 。 | It's late now.
+w 时间 | time | 你 有 时间 吗 ？ | Do you have time?
+c 间 | 门 日 | The sun 日 shining through a gap in the door 门. The space between things, or a room.
+
+SET 12
+r Eat and drink: 吃 + food. 吃饭 = to eat (a meal).
+r 好 + verb = nice to...: 好吃 = tasty, nice to eat.
+r 吧 at the end makes a suggestion: 我们吃饭吧！ Let's eat!
+p 乞 | beg | beg, begging | A person bent over, begging.
+p 反 | flip | flip, turn over, opposite | A hand 又 flipping something over.
+p 采 | pick | pick, gather | A hand picking fruit from a tree 木.
+p 勹 | wrap | wrap, wrapping | An arm wrapped around something.
+p 巳 | baby | baby, embryo | A baby curled up.
+p 鸟 | bird | bird | A bird with its eye, wing and tail.
+p 虫 | bug | bug, insect, worm | A bug with a big head.
+w 吃 | eat, eating | 你 吃 什么 ？ | What are you eating?
+c 吃 | 口 乞 | A mouth 口 begging 乞 for food: eat.
+w 饭 | meal, rice, food | 我们 吃 饭 吧 ！ | Let's eat!
+c 饭 | 饣 反 | Food 饣 you flip over 反 in the pan: a meal, rice.
+w 米饭 | rice, cooked rice | 我 不 吃 米饭 。 | I don't eat rice.
+c 米 | - | Rice grains scattered around a cross: rice.
+w 菜 | dish, vegetables, vegetable, food | 中午 吃 什么 菜 ？ | What dishes are we having for lunch?
+c 菜 | 艹 采 | Plants 艹 you pick 采: vegetables, dishes.
+w 面条儿 | noodles | 我 晚上 吃 面条儿 。 | I eat noodles in the evening.
+c 面 | - | A face with a nose in the middle: face. Also flour and noodles.
+c 条 | 夂 木 | Feet 夂 walking along a wooden 木 stick: a long strip.
+w 包子 | steamed bun, bun, buns | 包子 很 好吃 ！ | The buns are tasty!
+c 包 | 勹 巳 | Arms wrapped 勹 around a baby 巳: wrap, bag.
+w 饺子 | dumplings, dumpling | 我们 吃 饺子 吧 ！ | Let's have dumplings!
+c 饺 | 饣 交 | Food 饣 made by folding and crossing 交 the dough: dumplings. 交 gives the sound jiao.
+w 鸡蛋 | egg, eggs | 我 早上 吃 两 个 鸡蛋 。 | I eat two eggs in the morning.
+c 鸡 | 又 鸟 | A hand 又 grabbing a bird 鸟: chicken.
+c 蛋 | 疋 虫 | A little bug 虫 hiding under 疋: an egg.
+w 面包 | bread | 你 吃 面包 吗 ？ | Do you eat bread?
+w 好吃 | tasty, delicious, good | 妈妈 的 菜 很 好吃 ！ | Mum's cooking is delicious!

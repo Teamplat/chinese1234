@@ -1,0 +1,351 @@
+# Content for the study app, sets 37 to 52. Format: see content-01.txt.
+
+SET 37
+r Place words go after the thing: 桌子上面 on the table, 学校旁边 next to the school.
+r 左 left, 右 right: 左边 left side, 右边 right side.
+r 边 and 面 mean the same here: 前边 = 前面, 后边 = 后面.
+w 左 | left | 左 ， 右 ， 左 ！ | Left, right, left!
+c 左 | 工 | A left hand holding a tool 工: left.
+w 左边 | left, left side | 我 坐 你 左边 。 | I'll sit on your left.
+w 右 | right | 你 的 右 手 怎么 了 ？ | What's wrong with your right hand?
+c 右 | 口 | A right hand bringing food to the mouth 口: right.
+w 右边 | right, right side | 超市 在 右边 。 | The supermarket is on the right.
+w 旁边 | next to, beside | 药店 在 医院 旁边 。 | The pharmacy is next to the hospital.
+c 旁 | 立 方 | Standing 立 at the side, 方 for the sound pang: beside.
+w 前面 | in front, front, ahead | 学校 前面 有 一 个 商店 。 | There's a shop in front of the school.
+w 后面 | behind, back | 后面 的 人 是 谁 ？ | Who's the person behind?
+w 上面 | on top, above, on | 你 的 书 在 桌子 上面 。 | Your book is on the table.
+w 下面 | under, below, underneath | 猫 在 椅子 下面 。 | The cat is under the chair.
+w 面 | side, face | 我们 明天 见面 吧 ！ | Let's meet tomorrow!
+
+SET 38
+r A 离 B 很远 / 很近 = A is far from / close to B: 我家离学校很近。
+r 往 + direction + verb: 往前走 go straight ahead.
+r 走 = walk, or leave: 我走了！ I'm off!
+p 各 | each | each, every | Feet 夂 arriving at a mouth 口: each one.
+w 里面 | inside, in | 里面 有 人 吗 ？ | Is anyone inside?
+w 外面 | outside | 外面 很 冷 。 | It's cold outside.
+w 离 | from, away from | 我 家 离 学校 很 近 。 | My home is close to the school.
+c 离 | 亠 凶 | An animal with a head 亠 and a strange body 凶, running off: leave, away from.
+w 远 | far | 医院 离 这儿 远 吗 ？ | Is the hospital far from here?
+c 远 | 辶 元 | Walk 辶 and walk for yuan 元 of steps: far. 元 gives the sound yuan.
+w 近 | near, close | 超市 很 近 。 | The supermarket is close.
+c 近 | 辶 斤 | Walking 辶 just an axe's 斤 swing away: near.
+w 往 | towards, to | 往 前 走 。 | Go straight ahead.
+c 往 | 彳 主 | Stepping 彳 towards the master 主: towards.
+w 路 | road, way, route | 这 条 路 很 长 。 | This road is long.
+c 路 | 足 各 | The feet 足 of each 各 person walking: a road.
+w 路上 | on the way | 我 在 路上 ！ | I'm on my way!
+w 走 | walk, go, leave | 我 走 了 ， 再见 ！ | I'm off, bye!
+c 走 | 土 止 | A person running 土 above a foot 止: walk, go.
+w 走路 | walk, on foot | 我 每 天 走路 上学 。 | I walk to school every day.
+
+SET 39
+r 坐 + transport: 坐地铁 take the metro, 坐公交车 take the bus. But 打车 = take a taxi.
+r 快 = fast, also soon. 慢 = slow: 慢一点儿！ Slow down a bit!
+r 门口 = doorway, entrance: 学校门口 the school gate.
+p 失 | lose | lose | A hand letting something drop.
+p 曼 | long, slow | long, slow, man | A hand pulling something long. It gives the sound man.
+w 车站 | station, bus stop | 车站 在 哪儿 ？ | Where's the station?
+c 站 | 立 占 | Stand 立 in your spot 占: stand, a station.
+w 站 | stand, station, stop | 我 站 在 门口 。 | I'm standing at the door.
+w 地铁 | metro, subway, underground | 我们 坐 地铁 去 吧 。 | Let's take the metro.
+c 地 | 土 也 | The earth 土 is also 也 the ground under your feet.
+c 铁 | 钅 失 | Metal 钅 + 失 for the sound: iron. 地铁 = ground iron = metro.
+w 公交车 | bus | 公交车 来 了 ！ | The bus is here!
+c 交 | - | A person with crossed legs: cross, hand over.
+w 打车 | take a taxi, get a taxi | 我们 打车 吧 ！ | Let's take a taxi!
+w 快 | fast, quick, quickly, soon | 快 来 ！ | Come quickly!
+c 快 | 忄 夬 | A heart 忄 that decides 夬 in a flash: fast.
+w 慢 | slow, slowly | 请 慢 一点儿 说 。 | Please speak a bit more slowly.
+c 慢 | 忄 曼 | A heart 忄 that's long and slow 曼: slow.
+w 门 | door, gate | 请 开 门 。 | Please open the door.
+c 门 | - | A door with two leaves.
+w 门口 | doorway, entrance, gate | 我 在 学校 门口 。 | I'm at the school gate.
+
+SET 40
+r 机 = plane here: 机场 airport, 机票 plane ticket.
+r 票 = ticket: 门票 entrance ticket.
+r 旅游 = travel for fun: 去中国旅游 travel to China.
+p 示 | altar; show | altar, show | An altar table. It also means show.
+p 斿 | waving flag | flag, waving | A child 子 under a waving flag.
+p 酉 | wine jar | jar, wine jar | A wine jar.
+w 机场 | airport | 我 去 机场 。 | I'm going to the airport.
+w 机票 | plane ticket, air ticket, flight | 机票 很 贵 。 | Plane tickets are expensive.
+c 票 | 覀 示 | Paper under a cover 覀 burned on an altar 示: a ticket.
+w 票 | ticket, tickets | 你 买 票 了 吗 ？ | Did you buy a ticket?
+w 门票 | entrance ticket, ticket, admission | 门票 多少 钱 ？ | How much is the entrance ticket?
+w 飞 | fly | 鸟 在 飞 。 | The bird is flying.
+w 鸟 | bird, birds | 我 看见 一 只 鸟 。 | I saw a bird.
+c 鸟 | - | A bird with its eye, wing and tail.
+w 旅游 | travel, tour, travel for fun | 我 想 去 中国 旅游 。 | I want to travel to China.
+c 旅 | 方 | A person under a flag 方, travelling with a pack: travel.
+c 游 | 氵 斿 | Water 氵 + a child under a waving flag 斿: swim, travel around.
+w 出国 | go abroad | 你 想 出国 吗 ？ | Do you want to go abroad?
+w 外国 | foreign country, foreign, abroad | 我 有 很 多 外国 朋友 。 | I have lots of foreign friends.
+w 酒店 | hotel | 这 个 酒店 很 漂亮 。 | This hotel is beautiful.
+c 酒 | 氵 酉 | Liquid 氵 in a jar 酉: alcohol. 酒店 = hotel.
+
+SET 41
+r Ball games: 踢足球 play football (kick), 打篮球 play basketball (hit).
+r 跑步 = go running. 游泳 = swim.
+r 喜欢 + sport: 我喜欢运动。 I like doing sport.
+p 永 | forever | forever, always | Water flowing on and on.
+p 求 | ask for | ask for, request, qiu | A fur coat, something you ask for. It gives the sound qiu.
+p 监 | watch over | watch, lan | A person looking into a bowl. It gives the sound lan.
+p 易 | easy | easy, change | The sun over its rays: easy.
+w 运动 | sport, exercise | 我 每 天 运动 。 | I exercise every day.
+c 运 | 辶 云 | Clouds 云 moving 辶 across the sky: move. 运动 = sport.
+c 动 | 云 力 | Clouds 云 pushed by strength 力: move.
+w 跑 | run | 快 跑 ！ | Run!
+c 跑 | 足 包 | Feet 足 with a bag 包, running for the bus. 包 gives the sound pao.
+w 跑步 | run, go running, jog, jogging | 我 早上 跑步 。 | I go running in the morning.
+c 步 | 止 | One foot 止 in front of the other: a step.
+w 游泳 | swim, swimming | 你 会 游泳 吗 ？ | Can you swim?
+c 泳 | 氵 永 | In the water 氵 for ever 永: swim.
+w 游 | swim, tour | 我 游 了 一 个 小时 。 | I swam for an hour.
+w 球 | ball | 我们 去 打 球 吧 ！ | Let's go and play ball!
+c 球 | 王 求 | Jade 王 + 求 for the sound qiu: a round ball.
+w 篮球 | basketball | 他 每 天 打 篮球 。 | He plays basketball every day.
+c 篮 | ⺮ 监 | Bamboo ⺮ + 监 for the sound lan: a basket. 篮球 = basketball.
+w 足球 | football, soccer | 你 喜欢 踢 足球 吗 ？ | Do you like playing football?
+c 足 | - | A leg above a foot: foot.
+w 踢 | kick | 我们 踢 足球 吧 ！ | Let's play football!
+c 踢 | 足 易 | A foot 足 + easy 易: kick.
+w 打 | hit, play | 你 打 篮球 吗 ？ | Do you play basketball?
+
+SET 42
+r 有意思 = interesting, fun. 没意思 = boring.
+r Ask about hobbies: 你的爱好是什么？
+r Weather: 晴天 a sunny day, 阴天 a cloudy day.
+p 兆 | sign | sign, omen | Cracks in a bone: a sign.
+w 爱好 | hobby, hobbies | 你 的 爱好 是 什么 ？ | What's your hobby?
+w 跳舞 | dance, dancing | 她 喜欢 跳舞 。 | She likes dancing.
+c 跳 | 足 兆 | A foot 足 + 兆 for the sound tiao: jump, dance.
+c 舞 | - | A dancer holding things in both hands, feet below: dance.
+w 画 | draw, paint, picture, painting | 你 画 的 是 什么 ？ | What did you draw?
+c 画 | 田 | A field 田 in a frame: a picture, to draw.
+w 上网 | go online, use the internet | 我 晚上 上网 。 | I go online in the evening.
+c 网 | - | A net with crossed strings: net, internet.
+w 网上 | online, on the internet | 我 在 网上 买 东西 。 | I buy things online.
+w 有意思 | interesting, fun | 这 个 电影 很 有意思 。 | This film is interesting.
+w 没意思 | boring, not interesting | 这 本 书 没意思 。 | This book is boring.
+w 晴 | sunny, clear | 今天 是 晴 天 。 | It's a sunny day today.
+c 晴 | 日 青 | The sun 日 in a blue 青 sky: sunny. 青 gives the sound qing.
+w 阴 | cloudy, overcast | 明天 阴 天 。 | Tomorrow will be cloudy.
+c 阴 | 阝 月 | A town 阝 with only the moon 月 and no sun. Shady and cloudy.
+
+SET 43
+r Counting words: 一间房间 one room, 一条路 one road, 一条裤子 one pair of trousers.
+r 楼 = building, or floor: 三楼 the third floor.
+r 自己 = oneself: 我自己 myself, 你自己 yourself.
+p 娄 | lou sound | lou | Rice over a woman. It gives the sound lou.
+p 衤 | clothes | clothes | 衣 clothes, thin form on the left.
+p 库 | storeroom | store, storeroom, ku | A cart 车 under a shelter 广: a storeroom.
+p 毛 | hair, fur | hair, fur | Fur or feathers.
+p 衣 | clothes | clothes, shirt | A shirt with a collar and sleeves.
+w 床 | bed | 我 的 床 很 大 。 | My bed is big.
+w 楼 | building, floor, storey | 我 住 三 楼 。 | I live on the third floor.
+c 楼 | 木 娄 | Wood 木 + 娄 for the sound lou: a building with floors.
+w 间 | measure word, counting word for rooms | 我 家 有 三 间 房间 。 | There are three rooms in my home.
+w 条 | measure word, counting word for long things | 我 买 了 一 条 鱼 。 | I bought a fish.
+w 裤子 | trousers, pants | 这 条 裤子 很 好看 。 | These trousers look good.
+c 裤 | 衤 库 | Clothes 衤 + 库 for the sound ku: trousers.
+w 手表 | watch, wristwatch | 你 的 手表 真 漂亮 。 | Your watch is really beautiful.
+c 表 | 毛 衣 | Fur 毛 on the outside of clothes 衣: the outside, a watch face.
+w 打开 | open, turn on | 请 打开 电视 。 | Please turn on the TV.
+w 事情 | matter, thing, things to do | 我 有 很 多 事情 。 | I have a lot of things to do.
+c 情 | 忄 青 | A heart 忄 that's young and fresh 青: feelings. 青 gives the sound qing.
+w 自己 | oneself, myself, yourself, self | 我 自己 做饭 。 | I cook for myself.
+c 自 | - | A nose. People point at their nose to say "me": self.
+c 己 | - | A rope curled up on itself: self.
+
+SET 44
+r 班 = a class (group of students): 我们班 our class.
+r 名 counts people in a formal way: 五名学生 five students. Also a place: 第一名 first place.
+r 开学 = the school term starts. 高中 = high school.
+p 孝 | respect | respect, filial | A child 子 under an old man: respect for parents.
+p 攵 | hand with a stick | hand, stick | A hand holding a stick.
+p 司 | manage | manage | A person giving orders.
+w 班 | class | 我们 班 有 二十 个 学生 。 | There are twenty students in our class.
+w 教室 | classroom | 教室 在 三 楼 。 | The classroom is on the third floor.
+c 教 | 孝 攵 | A child respecting the old 孝 and a hand with a stick 攵: teach.
+c 室 | 宀 至 | You arrive 至 under the roof 宀: a room. 教室 = classroom.
+w 高中 | high school, senior high | 我 弟弟 上 高中 。 | My younger brother is at high school.
+w 开学 | school starts, term starts | 九月 开学 。 | School starts in September.
+w 笔 | pen, pencil | 你 有 笔 吗 ？ | Do you have a pen?
+c 笔 | ⺮ 毛 | Bamboo ⺮ with hair 毛 at the tip: a brush, a pen.
+w 本子 | notebook, exercise book | 这 是 我 的 本子 。 | This is my notebook.
+w 书包 | school bag, schoolbag, backpack | 书包 里 有 三 本 书 。 | There are three books in the school bag.
+w 词 | word | 这 个 词 是 什么 意思 ？ | What does this word mean?
+c 词 | 讠 司 | Speech 讠 that you manage 司: a word.
+w 题 | question, exercise | 这 个 题 我 不 会 。 | I can't do this question.
+w 名 | measure word, place, rank | 我 是 第一 名 ！ | I came first!
+
+SET 45
+r 懂 = understand: 你懂吗？ Do you understand? 我听懂了。 I understood (what I heard).
+r 记得 = remember. 忘 = forget: 我忘了！ I forgot!
+r 准备 + verb = get ready to, plan to: 我在准备考试。 I'm preparing for the exam.
+p 式 | style | style, form | A tool 工 with a mark.
+p 董 | dong sound | dong | Grass over something heavy. It gives the sound dong.
+w 教 | teach | 她 教 我 汉语 。 | She teaches me Chinese.
+w 考 | take an exam, test | 明天 考 什么 ？ | What's the exam tomorrow?
+c 考 | 耂 丂 | An old man 耂 testing you with a hook 丂: an exam.
+w 考试 | exam, test, take an exam | 我 三月 有 考试 。 | I have an exam in March.
+c 试 | 讠 式 | Speech 讠 in a set form 式: try, test.
+w 懂 | understand | 你 懂 吗 ？ | Do you understand?
+c 懂 | 忄 董 | A heart 忄 + 董 for the sound dong: understand.
+w 错 | wrong, mistake | 我 错 了 。 | I was wrong.
+w 意思 | meaning | 这 个 字 是 什么 意思 ？ | What does this character mean?
+w 记得 | remember | 你 记得 我 吗 ？ | Do you remember me?
+c 记 | 讠 己 | Speech 讠 for yourself 己: note it down, remember.
+w 忘 | forget, forgot | 我 忘 了 ！ | I forgot!
+c 忘 | 亡 心 | Gone 亡 from the heart 心: forget.
+w 准备 | prepare, get ready, plan to | 我 在 准备 考试 。 | I'm preparing for the exam.
+c 准 | 冫 隹 | A bird 隹 standing very still on the ice 冫: exact. 准备 = prepare.
+c 备 | 夂 田 | Feet 夂 going to the field 田 to get ready: prepare.
+
+SET 46
+r 次 = times: 一次 once, 两次 twice. 我去了两次。 I went twice.
+r 快要…了 = about to: 快要下雨了。 It's about to rain.
+r 生日快乐！ Happy birthday! 新年快乐！ Happy New Year!
+r Verb + 完 = finish doing it: 我吃完了。 I've finished eating.
+p 台 | stage | stage, tai | A mouth 口 under a small shape: a stage.
+w 周 | week | 一 周 七 天 。 | A week has seven days.
+c 周 | 冂 土 口 | Land 土 with a well 口 inside a border 冂: all around, a week.
+w 生日 | birthday | 今天 是 我 的 生日 。 | Today is my birthday.
+w 过年 | celebrate new year, chinese new year | 我们 回 家 过年 。 | We go home for New Year.
+c 过 | 辶 寸 | Walking 辶 past and waving a hand 寸: pass, cross.
+w 快乐 | happy | 生日 快乐 ！ | Happy birthday!
+c 乐 | - | A musical instrument on a stand: music, happy.
+w 次 | time, times | 我 去 了 两 次 。 | I went twice.
+c 次 | 冫 欠 | Two drops of ice 冫 next to an open mouth 欠, yawning. Yawn once, yawn twice: times.
+w 时 | time, when | 上课 时 不要 说话 。 | Don't talk during class.
+w 开始 | begin, start | 电影 开始 了 ！ | The film has started!
+c 始 | 女 台 | A woman 女 + 台 for the sound: the beginning, a birth.
+w 完 | finish, done, finished | 我 吃 完 了 。 | I've finished eating.
+c 完 | 宀 元 | The roof 宀 is on and the money 元 is spent. The house is finished.
+w 一会儿 | a moment, a while, a little while | 我 一会儿 来 。 | I'll come in a moment.
+w 快要 | about to, soon | 快要 下雨 了 。 | It's about to rain.
+
+SET 47
+r 已经…了 = already: 我已经吃了。 I've already eaten.
+r 从…到… = from... to...: 从八点到十点 from 8 to 10.
+r 就 = right away, then: 我就来！ I'm coming right away!
+r 最 = most: 最好 best, 最大 biggest. 一起 = together.
+p 京 | capital | capital, city | A tall building on a hill: the capital.
+p 尤 | especially | especially | A hand with something extra.
+p 取 | take | take, get | A hand 又 taking an ear.
+w 已经 | already | 我 已经 吃 了 。 | I've already eaten.
+c 已 | - | Like 己 (self) but the hook reaches higher: already.
+c 经 | 纟 工 | Silk threads 纟 stretched on a loom 工: go through. 已经 = already.
+w 经常 | often | 我 经常 看 电影 。 | I often watch films.
+w 有时 | sometimes | 我 有时 喝 咖啡 。 | I sometimes drink coffee.
+w 小时候 | childhood, when i was little, as a child | 小时候 我 很 喜欢 猫 。 | When I was little I loved cats.
+w 从小 | since childhood, since i was little | 他 从小 学习 汉语 。 | He's studied Chinese since he was little.
+c 从 | 人 人 | One person 人 walking behind another 人. Following, coming from somewhere.
+w 从 | from, since | 我 从 八 点 到 十 点 上课 。 | I have class from 8 to 10.
+w 就 | right away, then, just, only | 我 就 来 ！ | I'm coming right away!
+c 就 | 京 尤 | The capital 京, especially 尤 now: right away, just.
+w 一起 | together | 我们 一起 去 吧 ！ | Let's go together!
+w 跟 | with, follow | 你 跟 我 来 。 | Come with me.
+c 跟 | 足 艮 | Feet 足 that stubbornly 艮 follow you: with, follow.
+w 最 | most, best | 你 最 喜欢 什么 ？ | What do you like most?
+c 最 | 日 取 | Taking 取 more than anyone under the sun 日: most.
+
+SET 48
+r 让 + person + verb = let or make someone do: 妈妈让我睡觉。 Mum makes me go to bed.
+r 告诉 + person + thing: 告诉我你的名字。 Tell me your name.
+r 帮 + person + verb: 我帮你拿。 I'll carry it for you. 帮忙 = help (no person after it).
+p 邦 | nation | nation, country, bang | A town with a plant: a nation. It gives the sound bang.
+p 斥 | scold | scold | An axe 斤 with a dot: scold.
+p 关 | gate | gate, close, shut | Two bars on a gate.
+p 寺 | temple | temple | Earth 土 over a hand 寸: a temple.
+p 上 | up | up, on, above | A short line above the base line: up.
+w 帮 | help | 我 帮 你 。 | I'll help you.
+c 帮 | 邦 巾 | A nation's 邦 flag 巾 helping people: help.
+w 帮忙 | help, do a favour, do a favor | 谢谢 你 帮忙 ！ | Thanks for your help!
+w 告诉 | tell | 请 告诉 我 。 | Please tell me.
+c 告 | 牛 口 | Speaking 口 with the force of an ox 牛: tell.
+c 诉 | 讠 斥 | Speech 讠 scolding 斥: tell, complain.
+w 让 | let, make | 妈妈 让 我 睡觉 。 | Mum makes me go to bed.
+c 让 | 讠 上 | Speech 讠 from up 上 above: let, make someone do it.
+w 希望 | hope, wish | 我 希望 你 来 。 | I hope you come.
+c 希 | - | A cloth with a rare pattern: rare. 希望 = hope.
+c 望 | 亡 月 王 | A king 王 gazing at the moon 月 that's gone 亡: hope, look far.
+w 送 | give, give a gift, see off, send | 我 送 你 一 本 书 。 | I'm giving you a book.
+c 送 | 辶 关 | Walking 辶 someone to the gate 关: see them off, give.
+w 拿 | take, hold, carry | 我 帮 你 拿 。 | I'll carry it for you.
+c 拿 | 合 手 | Hands 手 closing 合 around something: take, hold.
+w 等 | wait | 请 等 一下 。 | Please wait a moment.
+c 等 | ⺮ 寺 | Bamboo ⺮ slips at the temple 寺, everyone waiting in line: wait.
+
+SET 49
+r Verb + 来 = towards me. Verb + 去 = away from me.
+r 进来 = come in (to where I am). 进去 = go in (away from me).
+r 出来 come out, 出去 go out, 回来 come back, 回去 go back.
+p 井 | well | well | A well seen from above, like #.
+w 出 | go out, come out, out | 他 出 了 门 。 | He went out the door.
+w 出来 | come out | 你 出来 吧 ！ | Come out!
+w 出去 | go out | 我 出去 一下 。 | I'm popping out for a moment.
+w 出门 | go out, leave home | 我 八 点 出门 。 | I leave home at 8.
+w 进 | enter, come in, go in | 请 进 ！ | Come in!
+c 进 | 辶 井 | Walking 辶 into a well 井: enter.
+w 进来 | come in | 你 进来 吧 。 | Come on in.
+w 进去 | go in | 我们 进去 吧 。 | Let's go in.
+w 回来 | come back, return | 你 什么 时候 回来 ？ | When are you coming back?
+w 回去 | go back, return | 我 想 回去 。 | I want to go back.
+
+SET 50
+r Verb + direction: 拿出来 take out, 走过去 walk over.
+r 上来 come up, 下去 go down: towards me is 来, away from me is 去.
+r 过去 = go over, and also the past. 起来 = get up, stand up.
+r 可能 = maybe, possible: 他可能不来。 He might not come.
+w 上来 | come up | 你 上来 吧 ！ | Come up!
+w 上去 | go up | 我们 上去 吧 。 | Let's go up.
+w 下来 | come down | 你 下来 ！ | Come down!
+w 下去 | go down | 我 下去 买 东西 。 | I'm going down to buy some things.
+w 过来 | come over, come here | 你 过来 一下 。 | Come over here a moment.
+w 过去 | go over, past, the past | 过去 的 事 别 说 了 。 | Don't bring up the past.
+w 起来 | get up, stand up | 起来 ！ 七 点 了 ！ | Get up! It's 7!
+w 动 | move | 别 动 ！ | Don't move!
+w 可能 | maybe, possible, possibly, might | 明天 可能 下雨 。 | It might rain tomorrow.
+
+SET 51
+r 因为…所以… = because… so…: 因为下雨，所以我不去。 Chinese uses both words together.
+r 虽然…但是… = although… (but)…: again, both words.
+r A 比 B + describing word: 我比你高。 I'm taller than you. No 很 after 比.
+r 还是 in a question = or: 茶还是咖啡？ Tea or coffee?
+p 犬 | dog | dog | Big 大 with a dot: a dog.
+w 因为 | because | 因为 下雨 ， 所以 我 不 去 。 | Because it's raining, I'm not going.
+c 因 | 囗 大 | A big 大 person stuck inside a box 囗. Why? Because...
+c 为 | - | A hand leading an elephant to work: for, because of.
+w 所以 | so, therefore | 我 很 累 ， 所以 想 休息 。 | I'm tired, so I want to rest.
+c 所 | 户 斤 | An axe 斤 by the door 户: a place. 所以 = so.
+w 虽然 | although, though | 虽然 很 贵 ， 但是 很 好 。 | Although it's expensive, it's good.
+c 虽 | 口 虫 | A mouth 口 over a bug 虫. Only used in 虽然: although.
+c 然 | 月 犬 灬 | Meat 月 from a dog 犬 over a fire 灬: cooked, of course, so. 虽然 = although.
+w 但是 | but, however | 我 想 去 ， 但是 没有 时间 。 | I want to go, but I don't have time.
+c 但 | 亻 旦 | A person 亻 at dawn 旦, only just up: but.
+w 但 | but | 他 很 忙 ， 但 很 高兴 。 | He's busy, but happy.
+w 为什么 | why | 你 为什么 不 来 ？ | Why aren't you coming?
+w 还是 | or, still | 你 喝 茶 还是 咖啡 ？ | Do you want tea or coffee?
+w 比 | than, compare | 我 比 你 高 。 | I'm taller than you.
+c 比 | 匕 匕 | Two people 匕 匕 side by side, comparing: than.
+
+SET 52
+r Verb + 得 + how: 他说得很好。 He speaks well.
+r 地 + verb: 慢慢地走 walk slowly. Here 地 is a light de, not dì.
+r Verb + 着 = an ongoing state: 门开着。 The door is open.
+r Verb + 过 = have done before: 我去过中国。 I've been to China.
+r 这么 / 那么 = so: 这么贵！ So expensive!
+w 得 | how well, particle | 他 说 得 很 好 。 | He speaks well.
+w 地 | ly, adverb, particle | 他 慢慢 地 走 。 | He walks slowly.
+w 着 | ongoing, ing, particle | 门 开 着 。 | The door is open.
+c 着 | 羊 目 | A sheep 羊 with its eye 目 open, watching: an ongoing state.
+w 过 | have done, ever, before, pass, cross | 我 去 过 中国 。 | I've been to China.
+w 正 | just, right in the middle of | 我 正 要 给 你 打电话 。 | I was just about to call you.
+w 这么 | so, this much, like this | 这么 贵 ！ | So expensive!
+w 那么 | so, that much, then | 那么 ， 我们 走 吧 。 | Well then, let's go.
+w 这样 | like this, this way | 你 这样 做 不 对 。 | Doing it like this isn't right.
+w 那样 | like that, that way | 我 也 想 那样 。 | I want to be like that too.
